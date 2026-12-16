@@ -1,14 +1,13 @@
-```html
 <!DOCTYPE html>
 <html lang="es">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Clases de Guitarra Online | Entendé lo que Tocás — Joaquín</title>
-<meta name="description" content="Clases de guitarra individuales, online y presenciales con Joaquín. Un método basado en el oído para entender armonía, melodía y ritmo — y tocar blues, rock, funk y jazz con libertad real.">
+<title>Armonía e improvisación jazzística para guitarra | Joaquín</title>
+<meta name="description" content="Formación en armonía e improvisación jazzística para guitarristas: entrenamiento musical y desarrollo del lenguaje. Clases con Joaquín, online y presenciales.">
 <link rel="canonical" href="https://landing-clases-koi.vercel.app/">
-<meta property="og:title" content="Entendé lo que tocás — Clases de guitarra con Joaquín">
-<meta property="og:description" content="Dejá de memorizar dibujos en el mástil. Empezá a escuchar, entender y tocar la música que amás.">
+<meta property="og:title" content="Entendé lo que tocás. Desarrollá tu lenguaje.">
+<meta property="og:description" content="Formación en armonía e improvisación jazzística para guitarristas.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="assets/joaquin-hero.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -892,6 +891,15 @@
       scroll-behavior:auto !important;
     }
   }
+
+  /* ---------- AJUSTES: titular y áreas ---------- */
+  .hero h1{max-width:15ch;font-size:clamp(2.3rem,4.6vw,3.8rem);}
+  .hero h1 em{display:block;}
+  .areas{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:2.4em;}
+  .area{background:var(--bg-elevated);border:1px solid var(--line);border-top:2px solid var(--accent-brass);border-radius:var(--radius-sm);padding:26px 24px;}
+  .area ul{list-style:none;margin:0;padding:0;}
+  .area li{padding:12px 0;border-top:1px solid var(--line);color:var(--text-muted);font-size:0.95rem;}
+  @media (max-width:640px){.areas{grid-template-columns:1fr;}}
 </style>
 </head>
 
@@ -949,15 +957,12 @@
       <div class="hero-grid">
 
         <div>
-          <span class="eyebrow">Clases de guitarra · Método por oído</span>
+          <span class="eyebrow">Guitarra · Armonía e improvisación</span>
 
-          <h1>Entendé lo que <em>tocás.</em></h1>
+          <h1>Entendé lo que tocás. <em>Desarrollá tu lenguaje.</em></h1>
 
           <p class="hero-sub">
-            Dejá de memorizar dibujos en el mástil. Empezá a escuchar,
-            entender y tocar la música que realmente te gusta — blues,
-            rock, funk, jazz o fusion — con un método que conecta tu oído
-            con tus manos.
+            Formación en armonía e improvisación jazzística para guitarristas.
           </p>
 
           <div class="hero-ctas">
@@ -975,7 +980,7 @@
             </a>
 
             <a href="#metodo" class="hero-scroll">
-              Ver cómo funciona el método ↓
+              Ver cómo se organiza la formación ↓
             </a>
 
           </div>
@@ -984,7 +989,7 @@
         <div class="hero-photo-wrap">
           <div class="hero-photo-frame">
             <img src="assets/joaquin-hero.jpg"
-                 alt="Joaquín, profesor de guitarra, en su estudio con una guitarra Telecaster"
+                 alt="Joaquín, profesor de armonía e improvisación, en su estudio con una guitarra Telecaster"
                  width="451"
                  height="395"
                  loading="eager">
@@ -1012,27 +1017,25 @@
 
   <section class="bg-b">
     <div class="wrap">
-      <span class="eyebrow">El problema</span>
-      <h2>¿Te suena familiar?</h2>
+      <span class="eyebrow">El punto de partida</span>
+      <h2>Saber recursos no es lo mismo que usarlos</h2>
 
       <p style="max-width:56ch;font-size:1.05rem;">
-        Aprendiste escalas. Memorizaste acordes. Practicaste posiciones durante meses.
-        Pero cuando te sentás a improvisar, hacés siempre las mismas frases.
-        Cuando cambia el tono, te perdés. No es que no practiques:
-        es que aprendiste <strong>dibujos</strong>, no <strong>música</strong>.
+        Podés conocer escalas, arpegios y frases, y aun así no encontrar la forma de
+        convertirlos en música cuando improvisás. Algunas situaciones habituales:
       </p>
 
       <div class="symptom-grid">
-        <div class="symptom-card">Improvisás siempre igual, como en piloto automático.</div>
-        <div class="symptom-card">Te perdés apenas cambia la tonalidad.</div>
-        <div class="symptom-card">No entendés por qué un acorde "funciona" ahí y no en otro lado.</div>
-        <div class="symptom-card">Sentís que avanzás muy lento, a pesar de practicar seguido.</div>
-        <div class="symptom-card">Podés tocar covers, pero no crear algo propio.</div>
-        <div class="symptom-card">Escuchás a tu guitarrista favorito y sentís esa libertad lejos.</div>
+        <div class="symptom-card">Conocés las escalas, pero tus solos suenan a recorrido de escalas.</div>
+        <div class="symptom-card">Te cuesta seguir los cambios de acordes sin perder la forma del tema.</div>
+        <div class="symptom-card">Estudiaste licks que no logran aparecer cuando improvisás.</div>
+        <div class="symptom-card">Te cuesta desarrollar una idea antes de pasar a la siguiente.</div>
+        <div class="symptom-card">Reconocés un sonido que te interesa, pero no sabés cómo está construido.</div>
+        <div class="symptom-card">Sentís que tus frases todavía no forman un discurso propio.</div>
       </div>
 
       <p class="lede">
-        El problema no sos vos. Es cómo te enseñaron a aprender guitarra.
+        Para usar un recurso con libertad hay que comprenderlo y escucharlo.
       </p>
     </div>
   </section>
@@ -1045,14 +1048,12 @@
 
   <section class="bg-a" id="gran-idea">
     <div class="wrap">
-      <span class="eyebrow">La idea central</span>
-      <h2>Las posiciones no son el problema.<br>Depender solo de ellas, sí.</h2>
+      <span class="eyebrow">El enfoque</span>
+      <h2>Comprender, escuchar<br>y utilizar creativamente.</h2>
 
       <div class="idea-panel">
-        <p>Las posiciones son un mapa. Sirven para ubicarte. Pero un mapa no te enseña a viajar — solo te muestra caminos posibles.</p>
-        <p>El problema aparece cuando dependés exclusivamente del mapa y dejás de escuchar hacia dónde vas.</p>
-        <p>Mi método hace lo contrario a lo que estás acostumbrado: en vez de darte más dibujos para memorizar, entrena tu oído para que empiece a guiar tus manos.</p>
-        <p class="idea-close">Cuando el oído guía, no hace falta memorizar nada. Simplemente sabés qué tocar.</p>
+        <p>Un enfoque que integra el entrenamiento armónico, melódico y rítmico con la audioperceptiva aplicada al instrumento, y el desarrollo del vocabulario necesario para construir un discurso musical propio.</p>
+        <p class="idea-close">No se trata solamente de aprender nuevos recursos, sino de desarrollar las capacidades para comprenderlos, escucharlos y utilizarlos creativamente al improvisar.</p>
       </div>
     </div>
   </section>
@@ -1066,65 +1067,37 @@
   <section class="bg-b" id="metodo">
     <div class="wrap">
       <span class="eyebrow">Cómo funciona</span>
-      <h2>Un mismo método.<br>Todo conectado.</h2>
-
+      <h2>Dos áreas<br>que se trabajan en conjunto</h2>
       <p style="max-width:52ch;">
-        No separo la música en materias sueltas. Todo lo que tocás — un blues,
-        un tema de funk, una improvisación de rock — nace del mismo lugar.
+        Una desarrolla tus capacidades musicales; la otra, tu vocabulario.
       </p>
-
-      <div class="flow">
-
-        <div class="flow-step">
-          <span class="tag">Punto de partida</span>
-          <h3>Estilos que amás</h3>
-          <p>Blues, rock, funk, jazz, fusion.</p>
+      <div class="areas">
+        <div class="area">
+          <h3>Entrenamiento musical</h3>
+          <p>Las capacidades que necesitás para improvisar.</p>
+          <ul>
+            <li><strong>Armónico:</strong> oír y comprender acordes y progresiones.</li>
+            <li><strong>Melódico:</strong> relacionar lo que imaginás con el mástil.</li>
+            <li><strong>Rítmico:</strong> pulso, subdivisión y fraseo.</li>
+            <li><strong>Audioperceptiva:</strong> reconocer con el oído, guitarra en mano.</li>
+            <li><strong>Improvisación:</strong> desarrollo de motivos, variación, continuidad y construcción de frases en tiempo real.</li>
+          </ul>
         </div>
-
-        <div class="flow-connector"></div>
-
-        <div class="flow-step">
-          <span class="tag">01</span>
-          <h3>Armonía</h3>
-          <p>Entender los acordes.</p>
+        <div class="area">
+          <h3>Desarrollo del lenguaje</h3>
+          <p>El vocabulario con el que se construye el discurso jazzístico.</p>
+          <ul>
+            <li><strong>Vocabulario jazzístico:</strong> licks y frases, entendidos por dentro.</li>
+            <li><strong>Recursos:</strong> herramientas melódicas y armónicas.</li>
+            <li><strong>Bebop y blues:</strong> fraseo y sonoridades centrales de la tradición.</li>
+            <li><strong>Lenguaje contemporáneo:</strong> incluido el <em>outside playing</em>: tensar la armonía saliendo de ella con intención.</li>
+            <li><strong>Estudios y etudes:</strong> piezas sobre repertorio para analizar y desarrollar recursos.</li>
+          </ul>
         </div>
-
-        <div class="flow-connector"></div>
-
-        <div class="flow-step">
-          <span class="tag">02</span>
-          <h3>Melodía</h3>
-          <p>Crear frases con sentido.</p>
-        </div>
-
-        <div class="flow-connector"></div>
-
-        <div class="flow-step">
-          <span class="tag">03</span>
-          <h3>Ritmo</h3>
-          <p>Que todo respire y groovee.</p>
-        </div>
-
-        <div class="flow-connector"></div>
-
-        <div class="flow-step">
-          <span class="tag">El motor</span>
-          <h3>Oído</h3>
-          <p>La base de todo el método.</p>
-        </div>
-
-        <div class="flow-connector"></div>
-
-        <div class="flow-step final">
-          <span class="tag">Resultado</span>
-          <h3>Libertad para tocar</h3>
-        </div>
-
       </div>
 
-      <p style="text-align:center;max-width:48ch;margin:2.2em auto 0;">
-        No aprendés recursos sueltos. Aprendés cuándo, cómo y por qué usarlos —
-        en la música que realmente querés tocar.
+      <p style="text-align:center;max-width:52ch;margin:2.2em auto 0;">
+        El repertorio es el contexto donde las dos áreas se encuentran: ahí se aplica y se desarrolla el lenguaje.
       </p>
     </div>
   </section>
@@ -1137,18 +1110,18 @@
 
   <section class="bg-b">
     <div class="wrap">
-      <span class="eyebrow">El cambio real</span>
-      <h2>Lo que cambia cuando entendés lo que tocás</h2>
+      <span class="eyebrow">El recorrido</span>
+      <h2>De acumular recursos a construir lenguaje</h2>
 
       <div class="shift-grid">
 
         <div class="shift-col shift-before">
-          <span class="shift-label">Antes</span>
+          <span class="shift-label">Acumular</span>
           <ul>
-            <li>Memorizás posiciones.</li>
-            <li>Dependés de diagramas.</li>
-            <li>Improvisás siempre igual.</li>
-            <li>Aprender canciones te lleva demasiado tiempo.</li>
+            <li>Sumar escalas y licks sueltos.</li>
+            <li>Depender de digitaciones.</li>
+            <li>Repetir frases tal como las aprendiste.</li>
+            <li>Estudiar temas como secuencias de acordes.</li>
           </ul>
         </div>
 
@@ -1157,12 +1130,12 @@
         </svg>
 
         <div class="shift-col shift-after">
-          <span class="shift-label">Después</span>
+          <span class="shift-label">Desarrollar</span>
           <ul>
-            <li>Entendés lo que tocás.</li>
-            <li>Comprendés cómo funciona la música.</li>
-            <li>Improvisás con intención.</li>
-            <li>Aprendés canciones más rápido.</li>
+            <li>Comprender de dónde sale cada recurso.</li>
+            <li>Guiarte también por el oído.</li>
+            <li>Variar y transformar ideas.</li>
+            <li>Usar el repertorio para construir lenguaje.</li>
           </ul>
         </div>
 
@@ -1172,16 +1145,16 @@
 
   <section class="bg-a">
     <div class="wrap">
-      <span class="eyebrow">Resultados</span>
-      <h2>Esto es lo que vas a poder hacer</h2>
+      <span class="eyebrow">Objetivos de trabajo</span>
+      <h2>Capacidades que vamos a desarrollar</h2>
 
       <ul class="results-list">
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 13l4 4L19 7"/></svg> Improvisar con confianza real, no en piloto automático.</li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 13l4 4L19 7"/></svg> Entender por qué un acorde funciona y elegir el siguiente con criterio.</li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 13l4 4L19 7"/></svg> Mover cualquier idea a cualquier tonalidad, sin quedarte trabado.</li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 13l4 4L19 7"/></svg> Sacar canciones de oído con mucha más facilidad.</li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 13l4 4L19 7"/></svg> Crear tus propias frases, en vez de repetir las de siempre.</li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 13l4 4L19 7"/></svg> Acercarte, de verdad, al sonido de los guitarristas que te inspiraron.</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 13l4 4L19 7"/></svg> Escuchar y seguir el movimiento armónico de un tema.</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 13l4 4L19 7"/></svg> Comprender la relación entre tus frases y los acordes.</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 13l4 4L19 7"/></svg> Desarrollar un motivo con variación y continuidad.</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 13l4 4L19 7"/></svg> Improvisar con mayor claridad rítmica.</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 13l4 4L19 7"/></svg> Transportar y adaptar vocabulario a distintos contextos.</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 13l4 4L19 7"/></svg> Construir, de a poco, un discurso musical propio.</li>
       </ul>
     </div>
   </section>
@@ -1216,7 +1189,7 @@
             <path d="M12 3v18M5 8l7-5 7 5M5 8v9l7 5 7-5V8"/>
           </svg>
           <h3>Personalizadas</h3>
-          <p>A tu nivel, tus gustos musicales y tus objetivos reales.</p>
+          <p>Según tu punto de partida, tus intereses y tus objetivos.</p>
         </div>
 
         <div class="feature-card">
@@ -1239,31 +1212,26 @@
         <span class="badge">Programa premium</span>
 
         <h2 style="max-width:20ch;">
-          Una biblioteca completa para entender lo que tocás, a tu ritmo
+          Clases grabadas para estudiar a tu ritmo
         </h2>
 
         <p style="max-width:52ch;">
-          Accedé a clases grabadas organizadas en dos grandes bloques —
-          dos caras de un mismo método.
+          Accedé al aula virtual con clases grabadas. La formación se apoya
+          en dos áreas complementarias.
         </p>
 
         <div class="block-cards">
 
           <div class="block-card">
-            <span class="tag">Bloque 1</span>
-            <h3>Aplicación musical</h3>
-            <p>
-              Cómo suenan el blues, el jazz, el funk y el rock cuando
-              entendés lo que estás haciendo.
-            </p>
+            <span class="tag">Área 1</span>
+            <h3>Entrenamiento musical</h3>
+            <p>Armonía, melodía, ritmo, audioperceptiva e improvisación.</p>
           </div>
 
           <div class="block-card">
-            <span class="tag">Bloque 2</span>
-            <h3>Fundamentos</h3>
-            <p>
-              Armonía, melodía, ritmo y oído: el porqué detrás de cada sonido.
-            </p>
+            <span class="tag">Área 2</span>
+            <h3>Desarrollo del lenguaje</h3>
+            <p>Vocabulario jazzístico, bebop, blues y lenguaje contemporáneo.</p>
           </div>
 
         </div>
@@ -1322,10 +1290,9 @@
           </p>
 
           <p style="font-size:1.05rem;">
-            Por eso hoy no enseño para que memorices más rápido. Enseño para
-            que <strong>vos</strong> también empieces a escuchar lo que tocás,
-            y puedas usarlo en la música que realmente te gusta — sin depender
-            de un diagrama.
+            Por eso mi especialidad es la armonía y la improvisación jazzística.
+            Enseño para que <strong>vos</strong> puedas escuchar y comprender lo que tocás,
+            y desarrollar tu propio lenguaje.
           </p>
         </div>
 
@@ -1397,17 +1364,17 @@
 
         <details class="faq-item">
           <summary>¿Sirve si soy principiante total y nunca toqué guitarra?</summary>
-          <p class="faq-a">Sí. El método se adapta a tu nivel — empezamos por donde estés parado hoy.</p>
+          <p class="faq-a">La formación está especializada en armonía e improvisación jazzística. Si recién empezás, escribime y vemos cuál es tu punto de partida.</p>
         </details>
 
         <details class="faq-item">
           <summary>¿Y si soy intermedio y ya sé varias escalas y acordes?</summary>
-          <p class="faq-a">Mejor todavía. Vas a entender por primera vez por qué funciona todo lo que ya sabés tocar.</p>
+          <p class="faq-a">Es una buena base. Trabajamos para que comprendas, escuches y puedas usar al improvisar eso que ya sabés.</p>
         </details>
 
         <details class="faq-item">
           <summary>¿Tengo que saber leer partituras o teoría musical?</summary>
-          <p class="faq-a">No. Trabajamos de oído primero. La teoría, si aparece, siempre está al servicio de lo que estás escuchando.</p>
+          <p class="faq-a">No es un requisito. Trabajamos con el oído y el instrumento, y la teoría acompaña para explicar lo que estás escuchando.</p>
         </details>
 
         <details class="faq-item">
@@ -1426,13 +1393,13 @@
         </details>
 
         <details class="faq-item">
-          <summary>¿Puedo elegir qué estilo aprender (blues, rock, funk, jazz)?</summary>
-          <p class="faq-a">Sí. De hecho es parte del método: trabajamos sobre la música que a vos te gusta escuchar.</p>
+          <summary>¿Sirve si toco otros géneros?</summary>
+          <p class="faq-a">Sí. Muchos recursos se pueden aplicar a otras músicas, aunque el eje de la formación es la armonía y la improvisación jazzística.</p>
         </details>
 
         <details class="faq-item">
           <summary>¿Cuánto tiempo tarda en notarse un cambio?</summary>
-          <p class="faq-a">Depende de cada alumno, pero la mayoría empieza a notar diferencias en su forma de escuchar y tocar desde las primeras semanas.</p>
+          <p class="faq-a">Depende de cada alumno, de su punto de partida y de su práctica.</p>
         </details>
 
         <details class="faq-item">
@@ -1473,15 +1440,13 @@
     <div class="wrap">
 
       <h2>
-        No necesitás memorizar más.<br>
-        Necesitás empezar a entender.
+        Entendé lo que tocás.<br>
+        Desarrollá tu lenguaje.
       </h2>
 
       <p>
-        No importa si sos principiante o si ya llevás años tocando.
-        Si sentís que hay un techo invisible que no podés cruzar,
-        no es falta de talento. Es falta de un método que conecte
-        tu oído con tus manos.
+        Si querés profundizar en la armonía y la improvisación jazzística,
+        contame dónde estás hoy y qué te gustaría desarrollar.
       </p>
 
       <div class="hero-ctas">
@@ -1515,8 +1480,8 @@
 <footer>
 
   <p>
-    Entendé lo que tocás — Clases de guitarra individuales,
-    online y presenciales.
+    Entendé lo que tocás — Armonía e improvisación jazzística para guitarristas.
+    Clases individuales, online y presenciales.
   </p>
 
   <p>
@@ -1561,4 +1526,3 @@
 
 </body>
 </html>
-```
