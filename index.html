@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>El Dojo Musical | Armonía aplicada a la guitarra</title>
+<meta name="description" content="Descubrí el ciclo diatónico y empezá a comprender las relaciones armónicas directamente en la guitarra. Accedé gratis al libro de estudio de El Dojo Musical.">
+<link rel="canonical" href="https://landing-clases-koi.vercel.app/">
+<meta property="og:title" content="El Dojo Musical — Entendé lo que tocás">
+<meta property="og:description" content="Explorá el ciclo diatónico y accedé gratis al libro de estudio de armonía aplicada a la guitarra.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/PERFIL TUS CLASES Y SUPERPROF.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,500&family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#1B140F;--bg2:#241A13;--panel:#2E2116;--panel2:#382819;--txt:#F2E9DC;--muted:#B6A491;--faint:#8A7864;--gold:#C89B4A;--gold2:#E0B664;--green:#3EAF6E;--line:#3D2E20;--display:'Fraunces',serif;--body:'Manrope',sans-serif;--mono:'JetBrains Mono',monospace}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.65 var(--body);-webkit-font-smoothing:antialiased}img,svg{max-width:100%;display:block}a{color:inherit}h1,h2,h3{font-family:var(--display);font-weight:500;line-height:1.12;margin:0 0 .55em}h1{font-size:clamp(2.4rem,5.5vw,4.25rem)}h2{font-size:clamp(1.9rem,4vw,2.8rem)}h3{font-size:1.35rem}p{color:var(--muted);margin:0 0 1em}strong{color:var(--txt)}em{color:var(--gold2)}section{padding:86px 0}.wrap{max-width:780px;margin:auto;padding:0 24px}.wide{max-width:1040px;margin:auto;padding:0 24px}.dark{background:var(--bg)}.light{background:var(--bg2)}.eyebrow{font: .75rem var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--gold);display:inline-flex;gap:10px;align-items:center;margin-bottom:1.3em}.eyebrow:before{content:'';width:22px;height:1px;background:var(--gold)}
+header{position:fixed;z-index:50;inset:0 0 auto;display:flex;justify-content:space-between;align-items:center;padding:16px 24px;background:linear-gradient(#1b140ff2,#1b140f00)}.brand{font:italic 1.1rem var(--display);text-decoration:none}.btn{display:inline-flex;justify-content:center;align-items:center;padding:13px 22px;border-radius:999px;text-decoration:none;font-weight:800;font-size:.92rem;border:1px solid transparent;transition:.15s}.gold{background:var(--gold);color:var(--bg);border-color:var(--gold2);box-shadow:0 8px 24px #c89b4a2e}.gold:hover{background:var(--gold2);transform:translateY(-2px)}.green{background:var(--green);color:#0d1f16}.ghost{background:transparent;border-color:var(--line);font-size:.84rem;padding:10px 17px}.ghost:hover{border-color:var(--gold)}
+.hero{min-height:92svh;display:flex;align-items:center;padding:125px 0 75px;position:relative;overflow:hidden;background:radial-gradient(ellipse 900px 500px at 15% 0%,#c89b4a1a,transparent 60%),var(--bg)}.grid{display:grid;grid-template-columns:1.5fr 1fr;gap:55px;align-items:center}.hero h1{max-width:14ch}.hero h1 em{display:block}.sub{font-size:1.15rem;max-width:53ch;margin-bottom:1.8em}.actions{display:flex;gap:13px;align-items:center;flex-wrap:wrap}.scroll{font: .76rem var(--mono);color:var(--faint);text-decoration:none}.photo{max-width:360px;justify-self:center;position:relative;width:100%;aspect-ratio:4/5;border:1px solid var(--line);border-radius:14px;overflow:visible;box-shadow:0 30px 60px -20px #0009}.photo img{width:100%;height:100%;object-fit:cover;object-position:50% 22%;border-radius:14px;filter:saturate(.86) contrast(1.05)}.tag{position:absolute;bottom:-14px;left:-14px;background:var(--gold);color:var(--bg);font: .72rem var(--mono);padding:8px 14px;border-radius:7px}
+.panel{background:var(--panel);border-left:3px solid var(--gold);border-radius:0 14px 14px 0;padding:clamp(25px,5vw,44px)}.panel p{font-size:1.04rem}.panel .btn{margin-top:8px}.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:2em}.card{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:20px;color:var(--txt)}.areas{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:2em}.area{background:var(--panel);border:1px solid var(--line);border-top:2px solid var(--gold);border-radius:6px;padding:24px}.area ul{list-style:none;padding:0;margin:0}.area li{border-top:1px solid var(--line);padding:11px 0;color:var(--muted);font-size:.94rem}.checks{list-style:none;padding:0;display:grid;gap:11px;margin-top:2em}.checks li{padding:15px 18px;background:var(--bg2);border:1px solid var(--line);border-radius:6px;color:var(--txt)}.features{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:2em}.feature{background:var(--panel);padding:22px 18px;border-radius:6px}.feature h3{font-size:1.05rem}.feature p{font-size:.9rem;margin:0}.about{display:grid;grid-template-columns:220px 1fr;gap:40px}.about img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:12px;border:1px solid var(--line)}.testimonials{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin-top:2em}.quote{background:var(--panel);border:1px solid var(--line);border-top:2px solid var(--gold);padding:21px;border-radius:6px}.quote p{font:italic 1rem/1.5 var(--display);color:var(--txt)}.stars{color:var(--gold)}.name{font: .73rem var(--mono);color:var(--faint)}details{border-bottom:1px solid var(--line)}details:first-of-type{border-top:1px solid var(--line)}summary{cursor:pointer;padding:20px 4px;font:1.08rem var(--display);list-style:none}summary:after{content:'+';float:right;color:var(--gold);font:1.4rem var(--body)}details[open] summary:after{transform:rotate(45deg)}.answer{padding:0 4px 20px;max-width:65ch}.final{text-align:center;background:radial-gradient(ellipse 700px 400px at 50% 0%,#c89b4a24,transparent 65%),var(--bg2)}.final h2{max-width:20ch;margin:0 auto .5em}.final p{max-width:55ch;margin:0 auto}.final .actions{justify-content:center;margin-top:1.6em}footer{text-align:center;padding:38px 24px 48px;color:var(--faint);font-size:.84rem}footer a{color:var(--gold);text-decoration:none}.float{position:fixed;right:18px;bottom:18px;z-index:60;opacity:0;transform:translateY(15px);pointer-events:none;transition:.3s;box-shadow:0 10px 30px #0007}.float.show{opacity:1;transform:none;pointer-events:auto}
+@media(max-width:820px){.grid{grid-template-columns:1fr;gap:32px}.hero{min-height:auto}.photo{max-width:270px;margin:8px auto 10px}.hero h1{max-width:16ch}}@media(max-width:640px){section{padding:62px 0}.cards,.areas,.about{grid-template-columns:1fr}.features{grid-template-columns:repeat(2,1fr)}.about img{max-width:260px}}@media(max-width:440px){.features{grid-template-columns:1fr}.btn{width:100%}.actions{align-items:stretch}.scroll{padding:8px 0}}@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+
+/* Sección de compra del libro */
+.nav-actions{display:flex;gap:8px;align-items:center}.nav-actions .btn{width:auto;font-size:.84rem;padding:10px 17px;white-space:nowrap}@media(max-width:440px){header{padding:12px;gap:8px}.brand{font-size:.95rem;line-height:1.2}.nav-actions{flex-direction:column;align-items:stretch;gap:6px}.nav-actions .btn{font-size:.76rem;padding:6px 12px}}
+#comprar{scroll-margin-top:40px}.prices{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:1.8em 0}.price{background:var(--panel);border:1px solid var(--line);border-top:2px solid var(--gold);border-radius:6px;padding:20px 24px}.price span{display:block;font:.72rem var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--faint)}.price strong{display:block;font:500 clamp(1.7rem,4vw,2.2rem)/1.3 var(--display);color:var(--gold2)}
+.buy-form{display:grid;grid-template-columns:1fr 1fr;gap:18px}.field{display:grid;gap:7px;min-width:0}.field.full,.buy-form .full{grid-column:1/-1}.field label,.buy-form legend{font-size:.86rem;font-weight:700;color:var(--txt)}.field input,.field textarea{width:100%;background:var(--bg);color:var(--txt);border:1px solid var(--line);border-radius:6px;padding:12px 14px;font:500 1rem var(--body)}.field input:focus,.field textarea:focus{outline:2px solid var(--gold);outline-offset:1px;border-color:var(--gold)}.field textarea{resize:vertical;min-height:96px}.buy-form fieldset{border:0;padding:0;margin:0;min-width:0}.buy-form legend{margin-bottom:7px;padding:0}.pay-options{display:flex;gap:12px;flex-wrap:wrap}.pay-options label{display:flex;gap:10px;align-items:center;flex:1 1 180px;padding:12px 16px;background:var(--bg);border:1px solid var(--line);border-radius:6px;cursor:pointer}.pay-options input{accent-color:var(--gold);width:18px;height:18px;margin:0}.pay-options label:focus-within{border-color:var(--gold)}.buy-form button{cursor:pointer;font-family:var(--body);justify-self:start}.buy-form button:disabled{opacity:.6;cursor:wait;transform:none}.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}.form-status{margin:0;padding:15px 18px;border-radius:6px;border:1px solid var(--line);color:var(--txt)}.form-status:empty{display:none}.form-status.ok{border-color:var(--green);background:#3eaf6e1a}.form-status.error{border-color:#d0705c;background:#d0705c1a}.form-note{font-size:.82rem;margin:0;color:var(--faint)}
+@media(max-width:640px){.prices,.buy-form{grid-template-columns:1fr}}@media(max-width:440px){.buy-form button{justify-self:stretch}}
+</style>
+</head>
+<body>
+<header><a href="#top" class="brand">El Dojo Musical</a><div class="nav-actions"><a href="#libro" class="btn ghost">Libro gratuito ↓</a><a href="#comprar" class="btn gold">Libro completo</a></div></header>
+<a class="btn green float" id="floatingCta" href="https://wa.me/5491150511232?text=Hola%2C%20Joaqu%C3%ADn.%20Llegu%C3%A9%20a%20trav%C3%A9s%20de%20El%20Dojo%20Musical%20y%20estuve%20explorando%20el%20material%20gratuito.%20Me%20gustar%C3%ADa%20conocer%20c%C3%B3mo%20son%20tus%20clases." target="_blank" rel="noopener">Consultar por clases</a>
+<main id="top">
+<section class="hero">
+ <div class="wide">
+  <div class="grid">
+   <div>
+    <span class="eyebrow">El Dojo Musical · Libro gratuito</span>
+    <h1>Hay una forma de entender la armonía que <em>cambia cómo tocás.</em></h1>
+    <p class="sub">Descubrí el ciclo diatónico y empezá a comprender cómo se relacionan los acordes, las funciones armónicas y las posibilidades musicales que aparecen en la guitarra.</p>
+    <div class="actions"><a href="/metodo.pdf" class="btn gold" download>↓ Acceder al libro gratuito</a><a href="#experiencia" class="scroll">Descubrir qué vas a encontrar ↓</a></div>
+    <p style="font-size:.82rem;margin-top:1.2em">Material de estudio de El Dojo Musical · Joaquín Loto</p>
+   </div>
+   <div class="photo"><img src="assets/PERFIL TUS CLASES Y SUPERPROF.jpg" alt="Joaquín, guitarrista y profesor de armonía e improvisación" width="451" height="395"><span class="tag">Joaquín Loto · Guitarra</span></div>
+  </div>
+ </div>
+</section>
+
+<section class="light" id="experiencia"><div class="wrap">
+ <span class="eyebrow">Tu punto de partida</span><h2>La armonía no es una colección de acordes aislados.</h2>
+ <p>Detrás de cada progresión hay relaciones. Cuando empezás a reconocerlas, dejás de pensar solamente en posiciones y empezás a comprender cómo funciona la música.</p>
+ <div class="panel" id="libro">
+  <h3>Empezá explorando el ciclo diatónico</h3>
+  <p>En el libro vas a encontrar herramientas para comprender las relaciones entre los acordes de una tonalidad y estudiar su funcionamiento directamente en la guitarra.</p>
+  <p>No se trata de memorizar fórmulas sin contexto: la idea es entender qué estás tocando, cómo se relaciona con lo que viene antes y después, y qué posibilidades abre.</p>
+  <a href="/metodo.pdf" class="btn gold" download>Descargar el libro gratuito →</a>
+ </div>
+ <p style="font-size:.88rem;margin-top:1.4em">Un libro de estudio con explicaciones, diagramas y ejercicios para trabajar sobre el instrumento.</p>
+</div></section>
+
+<section class="dark"><div class="wrap">
+ <span class="eyebrow">El punto de partida</span><h2>Saber recursos no es lo mismo que poder usarlos.</h2>
+ <p>Podés conocer escalas, arpegios y frases, y aun así no encontrar la forma de convertirlos en música cuando improvisás. Algunas situaciones habituales:</p>
+ <div class="cards">
+  <div class="card">Conocés las escalas, pero tus solos suenan a recorrido de escalas.</div>
+  <div class="card">Te cuesta seguir los cambios de acordes sin perder la forma del tema.</div>
+  <div class="card">Estudiaste licks que no logran aparecer cuando improvisás.</div>
+  <div class="card">Te cuesta desarrollar una idea antes de pasar a la siguiente.</div>
+  <div class="card">Reconocés un sonido que te interesa, pero no sabés cómo está construido.</div>
+  <div class="card">Sentís que tus frases todavía no forman un discurso propio.</div>
+ </div>
+ <h3 style="font-style:italic;margin-top:1.5em">Para usar un recurso con libertad hay que comprenderlo y escucharlo.</h3>
+</div></section>
+
+<section class="light"><div class="wrap">
+ <span class="eyebrow">El enfoque</span><h2>Comprender, escuchar y utilizar creativamente.</h2>
+ <div class="panel">
+  <p>Un enfoque que integra el entrenamiento armónico, melódico y rítmico con la audioperceptiva aplicada al instrumento, y el desarrollo del vocabulario necesario para construir un discurso musical propio.</p>
+  <p><em>No se trata solamente de aprender nuevos recursos, sino de desarrollar las capacidades para comprenderlos, escucharlos y utilizarlos creativamente al improvisar.</em></p>
+ </div>
+</div></section>
+
+<section class="dark" id="metodo"><div class="wrap">
+ <span class="eyebrow">Cómo se organiza el método</span><h2>Dos áreas que se trabajan en conjunto.</h2><p>Una desarrolla tus capacidades musicales; la otra, tu vocabulario.</p>
+ <div class="areas">
+  <div class="area"><h3>Entrenamiento musical</h3><p>Las capacidades que necesitás para improvisar.</p><ul>
+   <li><strong>Armónico:</strong> oír y comprender acordes y progresiones.</li><li><strong>Melódico:</strong> relacionar lo que imaginás con el mástil.</li><li><strong>Rítmico:</strong> pulso, subdivisión y fraseo.</li><li><strong>Audioperceptiva:</strong> reconocer con el oído, guitarra en mano.</li><li><strong>Improvisación:</strong> motivos, variación, continuidad y construcción de frases en tiempo real.</li>
+  </ul></div>
+  <div class="area"><h3>Desarrollo del lenguaje</h3><p>El vocabulario con el que se construye el discurso jazzístico.</p><ul>
+   <li><strong>Vocabulario jazzístico:</strong> licks y frases, entendidos por dentro.</li><li><strong>Recursos:</strong> herramientas melódicas y armónicas.</li><li><strong>Bebop y blues:</strong> fraseo y sonoridades centrales de la tradición.</li><li><strong>Lenguaje contemporáneo:</strong> incluido el <em>outside playing</em>, salir de la armonía con intención.</li><li><strong>Estudios y etudes:</strong> piezas sobre repertorio para analizar y desarrollar recursos.</li>
+  </ul></div>
+ </div>
+ <p style="text-align:center;margin-top:2em">El repertorio es el contexto donde las dos áreas se encuentran: ahí se aplica y se desarrolla el lenguaje.</p>
+</div></section>
+
+<section class="light"><div class="wrap">
+ <span class="eyebrow">El recorrido</span><h2>De acumular recursos a construir lenguaje.</h2>
+ <div class="areas">
+  <div class="area"><h3>Acumular</h3><ul><li>Sumar escalas y licks sueltos.</li><li>Depender de digitaciones.</li><li>Repetir frases tal como las aprendiste.</li><li>Estudiar temas como secuencias de acordes.</li></ul></div>
+  <div class="area"><h3>Desarrollar</h3><ul><li>Comprender de dónde sale cada recurso.</li><li>Guiarte también por el oído.</li><li>Variar y transformar ideas.</li><li>Usar el repertorio para construir lenguaje.</li></ul></div>
+ </div>
+</div></section>
+
+<section class="dark"><div class="wrap">
+ <span class="eyebrow">Objetivos de trabajo</span><h2>Capacidades que podemos desarrollar.</h2>
+ <ul class="checks"><li>✓ Escuchar y seguir el movimiento armónico de un tema.</li><li>✓ Comprender la relación entre tus frases y los acordes.</li><li>✓ Desarrollar un motivo con variación y continuidad.</li><li>✓ Improvisar con mayor claridad rítmica.</li><li>✓ Transportar y adaptar vocabulario a distintos contextos.</li><li>✓ Construir, de a poco, un discurso musical propio.</li></ul>
+</div></section>
+
+<section class="light"><div class="wide">
+ <span class="eyebrow">Sobre las clases</span><h2>Clases hechas a tu medida.</h2>
+ <div class="features">
+  <div class="feature"><h3>Individuales</h3><p>Toda la clase está dedicada a tu proceso y tus objetivos.</p></div>
+  <div class="feature"><h3>Online o presenciales</h3><p>Elegimos la modalidad que mejor se adapte a vos.</p></div>
+  <div class="feature"><h3>Personalizadas</h3><p>Según tu punto de partida, tus intereses y tus objetivos.</p></div>
+  <div class="feature"><h3>Con seguimiento</h3><p>Ejercicios y feedback sobre tu proceso de estudio.</p></div>
+ </div>
+</div></section>
+
+<section class="dark"><div class="wrap">
+ <span class="eyebrow">Sobre mí</span><h2>Por qué enseño así.</h2>
+ <div class="about">
+  <img src="assets/joaquin-hero.jpg" alt="Joaquín tocando guitarra en su estudio" loading="lazy">
+  <div><p>Yo también aprendí memorizando posiciones. Sabía mover las manos, pero no entendía del todo lo que estaba pasando debajo de lo que tocaba.</p>
+  <p>Cuando empecé a entrenar el oído en serio, cambió mi manera de estudiar. Entendí la importancia de relacionar lo que uno toca con lo que puede escuchar e imaginar.</p>
+  <p>Por eso mi especialidad es la armonía y la improvisación jazzística: enseñar a escuchar y comprender lo que tocás para desarrollar tu propio lenguaje.</p>
+  <p><strong>Joaquín Loto</strong><br>Guitarrista y profesor de armonía e improvisación.</p></div>
+ </div>
+</div></section>
+
+<section class="light"><div class="wide">
+ <span class="eyebrow">Testimonios</span><h2>Lo que dicen mis alumnos.</h2>
+ <div class="testimonials">
+  <div class="quote"><span class="stars">★★★★★</span><p>“Después de mucho tiempo buscando, finalmente di con Joaquín y estoy aprendiendo música como se debe aprender.”</p><span class="name">— Alejandro</span></div>
+  <div class="quote"><span class="stars">★★★★★</span><p>“Cada clase abre la cabeza y expande el vocabulario musical. La metodología se adapta a cada alumno.”</p><span class="name">— Brian Oropeza</span></div>
+  <div class="quote"><span class="stars">★★★★★</span><p>“Muy buenas sus clases. Un genio que lo da todo para transmitirlo a sus alumnos.”</p><span class="name">— Diego</span></div>
+  <div class="quote"><span class="stars">★★★★★</span><p>“Excelente profesor, con mucha paciencia. Guía clara y gran guitarrista.”</p><span class="name">— Francisco</span></div>
+  <div class="quote"><span class="stars">★★★★★</span><p>“Paciente y súper amable con niños. Se adapta a lo que sus estudiantes están buscando.”</p><span class="name">— Cecilia</span></div>
+ </div>
+</div></section>
+
+<section class="dark"><div class="wrap">
+ <span class="eyebrow">Preguntas frecuentes</span><h2>Algunas preguntas antes de empezar.</h2>
+ <details><summary>¿Qué voy a encontrar en el libro gratuito?</summary><p class="answer">Un material de estudio de armonía aplicada a la guitarra, con explicaciones, diagramas y ejercicios. Podés recorrerlo a tu ritmo y elegir por dónde empezar.</p></details>
+ <details><summary>¿Tengo que saber teoría musical?</summary><p class="answer">No necesitás dominar teoría para empezar a explorar el material. La teoría acompaña el trabajo con el instrumento y ayuda a comprender lo que estás tocando.</p></details>
+ <details><summary>¿Sirve si soy intermedio y ya conozco escalas y acordes?</summary><p class="answer">Sí. El objetivo es que puedas relacionar esos conocimientos, escucharlos y utilizarlos musicalmente.</p></details>
+ <details><summary>¿Sirve si toco otros géneros?</summary><p class="answer">Sí. El eje es la armonía y la improvisación jazzística, pero muchas de las herramientas pueden aplicarse a otros contextos musicales.</p></details>
+ <details><summary>¿Cómo son las clases?</summary><p class="answer">Son individuales, online o presenciales, y se organizan según tu nivel, tus intereses y tus objetivos.</p></details>
+ <details><summary>¿Cómo puedo consultar por clases?</summary><p class="answer">Escribime por WhatsApp y contame brevemente qué estás tocando y qué te gustaría desarrollar. A partir de ahí vemos si las clases son adecuadas para vos.</p></details>
+</div></section>
+
+<!-- ===== COMPRA DEL LIBRO: podés editar los textos entre las etiquetas ===== -->
+<section class="light" id="comprar"><div class="wrap">
+ <span class="eyebrow">El libro completo</span><!-- TÍTULO -->
+ <h2>Adquirí el Dojo Musical Completo</h2>
+ <!-- DESCRIPCIÓN -->
+ <p>Accedé al libro digital completo y profundizá tu entrenamiento armónico, melódico y rítmico, con un sistema de estudio orientado a desarrollar tu lenguaje musical y tu capacidad de improvisación.</p>
+ <!-- PRECIOS (si los cambiás, cambialos también más abajo, en precio_publicado) -->
+ <div class="prices">
+  <div class="price"><span>Argentina</span><strong>$60.000 ARS</strong></div>
+  <div class="price"><span>Internacional</span><strong>USD 60</strong></div>
+ </div>
+ <div class="panel">
+  <h3>Solicitá tu compra</h3>
+  <form class="buy-form" id="buyForm" method="post" novalidate>
+   <div class="field"><label for="bf-nombre">Nombre y apellido</label><input id="bf-nombre" name="nombre" type="text" autocomplete="name" maxlength="100" required></div>
+   <div class="field"><label for="bf-email">Correo electrónico</label><input id="bf-email" name="email" type="email" autocomplete="email" maxlength="150" required></div>
+   <div class="field full"><label for="bf-pais">País</label><input id="bf-pais" name="pais" type="text" autocomplete="country-name" maxlength="60" required></div>
+   <fieldset class="full">
+    <legend>Medio de pago</legend>
+    <div class="pay-options">
+     <label><input type="radio" name="medio_de_pago" value="Mercado Pago" required> Mercado Pago</label>
+     <label><input type="radio" name="medio_de_pago" value="PayPal"> PayPal</label>
+    </div>
+   </fieldset>
+   <div class="field full"><label for="bf-comentario">Comentario (opcional)</label><textarea id="bf-comentario" name="comentario" maxlength="1000"></textarea></div>
+   <div class="hp" aria-hidden="true"><label for="bf-website">No completar</label><input id="bf-website" name="website" type="text" tabindex="-1" autocomplete="off"></div>
+   <p class="form-status full" id="buyStatus" role="status" aria-live="polite"></p>
+   <button type="submit" class="btn gold full" id="buyButton">Solicitar compra</button>
+   <p class="form-note full">Este formulario no cobra nada. Tus datos se envían por un servicio de formularios y se usan solo para responder tu solicitud.</p>
+   <noscript><p class="form-note full">Para enviar la solicitud necesitás tener JavaScript activado.</p></noscript>
+  </form>
+ </div>
+</div></section>
+
+<section class="final"><div class="wrap">
+ <span class="eyebrow">El próximo paso</span><h2>Entendé lo que tocás.<br>Desarrollá tu lenguaje.</h2>
+ <p>Empezá explorando el libro gratuito. Y si después querés trabajar estos contenidos de manera personalizada, podemos conversar sobre tus objetivos.</p>
+ <div class="actions"><a href="/metodo.pdf" class="btn gold" download>Descargar el libro gratuito</a>
+ <a href="https://wa.me/5491150511232?text=Hola%2C%20Joaqu%C3%ADn.%20Llegu%C3%A9%20a%20trav%C3%A9s%20de%20El%20Dojo%20Musical%20y%20estuve%20explorando%20el%20material%20gratuito.%20Me%20gustar%C3%ADa%20conocer%20c%C3%B3mo%20son%20tus%20clases." class="btn green" target="_blank" rel="noopener">Consultar por clases →</a></div>
+</div></section>
+</main>
+<footer><p>El Dojo Musical — Armonía e improvisación jazzística para guitarristas.</p><p>Joaquín Loto · Clases individuales, online y presenciales.</p><p><a href="https://wa.me/5491150511232" target="_blank" rel="noopener">Escribime por WhatsApp</a></p></footer>
+<script>
+(function(){
+ const button=document.getElementById('floatingCta');
+ const hero=document.querySelector('.hero');
+ if(!button||!hero||!('IntersectionObserver' in window))return;
+ const observer=new IntersectionObserver(entries=>{
+  entries.forEach(entry=>button.classList.toggle('show',!entry.isIntersecting));
+ },{threshold:.05});
+ observer.observe(hero);
+})();
+</script>
+<script>
+/* Solicitud de compra del libro (llega solo por correo) */
+(function(){
+ /* ▼▼▼ CAMBIAR SOLO ESTO: reemplazá PEGAR_TU_CORREO por tu correo ▼▼▼ */
+ const MI_CORREO='joaquinmonder93@gmail.com';
+ /* ▲▲▲ No hace falta tocar nada más ▲▲▲ */
+ const FORM_ENDPOINT=MI_CORREO.includes('@')?'https://formsubmit.co/ajax/'+MI_CORREO.trim():'';
+
+ const form=document.getElementById('buyForm');
+ if(!form)return;
+ const button=document.getElementById('buyButton');
+ const status=document.getElementById('buyStatus');
+ const MSG_OK='¡Gracias por tu interés! Recibimos tu solicitud. En breve recibirás un correo con las instrucciones de pago correspondientes.';
+ const MSG_ERROR='No pudimos enviar tu solicitud. Revisá tu conexión e intentá de nuevo en unos minutos.';
+ const MSG_OFF='El formulario de compra todavía no está activado. Tu solicitud no se envió.';
+
+ function show(text,type){
+  status.textContent=text;
+  status.className='form-status full'+(type?' '+type:'');
+ }
+
+ form.addEventListener('submit',async function(event){
+  event.preventDefault();
+  if(button.disabled)return;
+  show('','');
+  form.querySelectorAll('input[type="text"]:not(#bf-website),input[type="email"],textarea').forEach(el=>el.value=el.value.trim());
+  if(!form.reportValidity())return;
+  if(form.elements.website.value)return; /* trampa para bots */
+  if(!FORM_ENDPOINT){show(MSG_OFF,'error');return;}
+
+  const data=new FormData(form);
+  data.delete('website');
+  data.append('_subject','Solicitud de compra · Dojo Musical Completo');
+  data.append('libro','Dojo Musical Completo');
+  data.append('precio_publicado','Argentina $60.000 ARS / Internacional USD 60');
+
+  button.disabled=true;
+  button.textContent='Enviando…';
+  const controller=new AbortController();
+  const timer=setTimeout(()=>controller.abort(),15000);
+  try{
+   const response=await fetch(FORM_ENDPOINT,{method:'POST',body:data,headers:{Accept:'application/json'},signal:controller.signal});
+   const result=await response.json();
+   if(!response.ok||String(result.success)==='false'||result.ok===false)throw new Error('envio');
+   form.reset();
+   show(MSG_OK,'ok');
+  }catch(error){
+   show(MSG_ERROR,'error');
+  }finally{
+   clearTimeout(timer);
+   button.disabled=false;
+   button.textContent='Solicitar compra';
+  }
+ });
+})();
+</script>
+</body>
+</html>
