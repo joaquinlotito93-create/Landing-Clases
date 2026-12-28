@@ -1441,17 +1441,24 @@ target="_blank" rel="noopener">Consultar por clases</a>
 
  let waiting=false;
  let timeout=null;
+ let requestStarted=false;
 
  function openModal(){
   modal.classList.add('open');
   modal.setAttribute('aria-hidden','false');
   document.body.style.overflow='hidden';
+
   status.textContent='';
   status.className='pdf-status';
+
   downloadLink.classList.remove('show');
   submitButton.style.display='';
   submitButton.disabled=false;
   submitButton.textContent='Acceder al PDF gratuito →';
+
+  waiting=false;
+  requestStarted=false;
+
   setTimeout(()=>email.focus(),100);
  }
 
@@ -1480,6 +1487,22 @@ target="_blank" rel="noopener">Consultar por clases</a>
   }
  });
 
+ // La respuesta de Google Apps Script llega al iframe.
+ // No necesitamos leer su contenido ni usar postMessage.
+ frame.addEventListener('load',function(){
+  if(!waiting||!requestStarted)return;
+
+  clearTimeout(timeout);
+  waiting=false;
+  requestStarted=false;
+
+  status.textContent='¡Registro procesado! Ya podés descargar el material.';
+  status.className='pdf-status ok';
+
+  submitButton.style.display='none';
+  downloadLink.classList.add('show');
+ });
+
  form.addEventListener('submit',function(event){
   event.preventDefault();
 
@@ -1494,77 +1517,26 @@ target="_blank" rel="noopener">Consultar por clases</a>
   }
 
   waiting=true;
+  requestStarted=true;
+
   submitButton.disabled=true;
   submitButton.textContent='Registrando…';
+
   status.textContent='Estamos registrando tu correo. Esperá un momento…';
   status.className='pdf-status';
 
   timeout=setTimeout(function(){
    waiting=false;
+   requestStarted=false;
+
    submitButton.disabled=false;
    submitButton.textContent='Volver a intentar';
-   status.textContent='No pudimos confirmar el registro. Revisá tu conexión e intentá nuevamente.';
-   status.className='pdf-status error';
-  },25000);
 
-  // El formulario se envía al iframe oculto.
-  // Apps Script confirma el resultado mediante postMessage.
+   status.textContent='No pudimos detectar la respuesta del registro. Si ya enviaste el formulario, podés intentar descargar el material nuevamente.';
+   status.className='pdf-status error';
+  },30000);
+
   form.submit();
- });
-
- window.addEventListener('message',function(event){
-  const data=event.data;
-
-  if(!data||data.type!=='pdf-registration')return;
-
-  clearTimeout(timeout);
-  waiting=false;
-
-  if(data.ok===true){
-   status.textContent='¡Registro confirmado! Ya podés descargar el material.';
-   status.className='pdf-status ok';
-   submitButton.style.display='none';
-   downloadLink.classList.add('show');
-  }else{
-   submitButton.disabled=false;
-   submitButton.textContent='Volver a intentar';
-   status.textContent=data.message||'No pudimos completar el registro. Revisá el correo e intentá nuevamente.';
-   status.className='pdf-status error';
-  }
  });
 })();
 </script>
-
-<!-- CONTROL DEL SONIDO DEL VIDEO HERO -->
-
-<script>
-document.addEventListener('DOMContentLoaded',function(){
- const video=document.getElementById('heroVideo');
- const button=document.getElementById('soundToggle');
- if(!video||!button)return;
-
- video.muted=true;
- video.play().catch(function(error){
-  console.log('Autoplay bloqueado:',error);
- });
-
- button.addEventListener('click',function(){
-  if(video.muted){
-   video.muted=false;
-   video.volume=1;
-   video.play().then(function(){
-    button.textContent='🔇 SILENCIAR';
-   }).catch(function(){
-    video.muted=true;
-    button.textContent='🔊 ACTIVAR SONIDO';
-   });
-  }else{
-   video.muted=true;
-   button.textContent='🔊 ACTIVAR SONIDO';
-  }
- });
-});
-</script>
-
-</body>
-</html>
