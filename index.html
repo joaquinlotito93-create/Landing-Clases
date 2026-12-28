@@ -62,6 +62,7 @@ p{color:var(--muted);margin:0 0 1em}
 strong{color:var(--txt)}
 em{color:var(--gold2)}
 section{padding:86px 0}
+section[id]{scroll-margin-top:150px}
 
 .wrap{max-width:780px;margin:auto;padding:0 24px}
 .wide{max-width:1040px;margin:auto;padding:0 24px}
@@ -85,50 +86,77 @@ section{padding:86px 0}
   background:var(--gold)
 }
 
-/* HEADER */
+/* HEADER: LOGO Y BOTONES CENTRADOS */
 
 header{
-  position:fixed;
+  position:sticky;
+  top:0;
   z-index:50;
-  inset:0 0 auto;
+  width:100%;
   display:flex;
-  justify-content:space-between;
+  flex-direction:column;
+  justify-content:center;
   align-items:center;
-  padding:14px 24px;
-  background:rgba(8,9,12,.94);
+  gap:10px;
+  padding:10px 20px 13px;
+  background:rgba(8,9,12,.97);
   backdrop-filter:blur(16px);
-  border-bottom:1px solid rgba(198,164,106,.15)
+  border-bottom:1px solid rgba(198,164,106,.22);
+  box-shadow:0 8px 25px rgba(0,0,0,.25)
 }
+
 .brand{
   display:flex;
+  flex-direction:column;
+  justify-content:center;
   align-items:center;
-  gap:11px;
+  gap:3px;
   font-family:var(--body);
   font-style:normal;
   font-weight:800;
-  font-size:.95rem;
-  letter-spacing:.08em;
-  text-decoration:none
+  font-size:.83rem;
+  letter-spacing:.12em;
+  text-decoration:none;
+  text-align:center
 }
+
 .brand img{
-  width:46px;
-  height:46px;
+  width:58px;
+  height:58px;
   object-fit:contain;
-  border-radius:50%
+  object-position:center;
+  border-radius:0;
+  margin:auto;
+  flex-shrink:0
 }
+
 .brand-sub{
   display:block;
   color:var(--gold);
-  font-size:.58rem;
-  letter-spacing:.13em;
+  font-size:.57rem;
+  letter-spacing:.17em;
   font-weight:600
 }
-.nav-actions{display:flex;gap:8px;align-items:center}
+
+.nav-actions{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  gap:12px;
+  width:100%;
+  max-width:470px;
+  margin:0 auto
+}
+
 .nav-actions .btn{
+  flex:1 1 0;
+  min-width:0;
   width:auto;
-  font-size:.84rem;
-  padding:10px 17px;
-  white-space:nowrap
+  min-height:45px;
+  font-size:.83rem;
+  padding:11px 13px;
+  white-space:nowrap;
+  text-align:center
 }
 
 /* BUTTONS */
@@ -158,11 +186,15 @@ header{
 .green{background:var(--green);color:#0d1f16}
 .ghost{
   background:transparent;
-  border-color:var(--line);
+  border-color:var(--gold);
+  color:var(--gold2);
   font-size:.84rem;
   padding:10px 17px
 }
-.ghost:hover{border-color:var(--gold)}
+.ghost:hover{
+  background:rgba(198,164,106,.12);
+  border-color:var(--gold2)
+}
 .scroll{
   font:.76rem var(--mono);
   color:var(--faint);
@@ -172,10 +204,10 @@ header{
 /* HERO */
 
 .hero{
-  min-height:92svh;
+  min-height:85svh;
   display:flex;
   align-items:center;
-  padding:135px 0 75px;
+  padding:85px 0 75px;
   position:relative;
   overflow:hidden;
   background:
@@ -382,8 +414,10 @@ footer a{color:var(--gold);text-decoration:none}
 
 /* PURCHASE SECTION */
 
-#comprar{scroll-margin-top:90px}
-#libro{scroll-margin-top:100px}
+#comprar{scroll-margin-top:150px}
+#libro{scroll-margin-top:150px}
+#metodo{scroll-margin-top:150px}
+
 .prices{
   display:grid;
   grid-template-columns:1fr 1fr;
@@ -482,7 +516,7 @@ footer a{color:var(--gold);text-decoration:none}
 .form-status.error{border-color:#d0705c;background:#d0705c1a}
 .form-note{font-size:.82rem;margin:0;color:var(--faint)}
 
-/* RESPONSIVE */
+/* TABLET */
 
 @media(max-width:820px){
   .grid{grid-template-columns:1fr;gap:32px}
@@ -490,26 +524,78 @@ footer a{color:var(--gold);text-decoration:none}
   .photo{max-width:270px;margin:8px auto 10px}
   .hero h1{max-width:16ch}
 }
+
+/* MOBILE */
+
 @media(max-width:640px){
   section{padding:62px 0}
   .cards,.areas,.about{grid-template-columns:1fr}
   .features{grid-template-columns:repeat(2,1fr)}
   .about img{max-width:260px}
   .prices,.buy-form{grid-template-columns:1fr}
-}
-@media(max-width:440px){
-  header{padding:10px 12px;gap:8px}
-  .brand{font-size:.78rem;line-height:1.2;gap:7px}
-  .brand img{width:36px;height:36px}
-  .brand-sub{font-size:.51rem}
-  .nav-actions{flex-direction:column;align-items:stretch;gap:5px}
-  .nav-actions .btn{font-size:.68rem;padding:6px 10px}
+
+  header{
+    padding:9px 12px 12px;
+    gap:9px
+  }
+
+  .brand img{
+    width:49px;
+    height:49px
+  }
+
+  .brand{
+    font-size:.77rem;
+    gap:2px
+  }
+
+  .brand-sub{
+    font-size:.52rem
+  }
+
+  .nav-actions{
+    flex-direction:row;
+    justify-content:center;
+    align-items:stretch;
+    width:100%;
+    max-width:440px;
+    gap:8px
+  }
+
+  .nav-actions .btn{
+    flex:1 1 0;
+    width:auto;
+    min-width:0;
+    min-height:46px;
+    padding:10px 6px;
+    font-size:.73rem;
+    line-height:1.2;
+    white-space:normal
+  }
+
+  .hero{
+    padding:52px 0 65px
+  }
+
+  .hero h1{
+    font-size:clamp(2.3rem,9vw,3.2rem)
+  }
+
+  .sub{font-size:1.02rem}
+
   .features{grid-template-columns:1fr}
+
   .btn{width:100%}
   .actions{align-items:stretch}
   .scroll{padding:8px 0}
   .buy-form button{justify-self:stretch}
 }
+
+@media(max-width:350px){
+  .nav-actions{gap:6px}
+  .nav-actions .btn{font-size:.68rem;padding:9px 4px}
+}
+
 @media(prefers-reduced-motion:reduce){
   *{scroll-behavior:auto!important;transition:none!important}
 }
@@ -520,12 +606,22 @@ footer a{color:var(--gold);text-decoration:none}
 
 <header>
   <a href="#top" class="brand">
-    <img src="assets/logo-joaquin.png" alt="Logotipo Joaquín Clases de Guitarra">
-    <span>JOAQUIN<span class="brand-sub">_CLASESGUITARRA</span></span>
+    <img
+      src="assets/logo-joaquin.png"
+      alt="Logotipo Joaquín Clases de Guitarra"
+      onerror="this.style.display='none';document.getElementById('logoFallback').style.display='block';"
+    >
+    <span id="logoFallback" style="display:none">JOAQUÍN
+      <span class="brand-sub">CLASES DE GUITARRA</span>
+    </span>
+    <span class="brand-wordmark">JOAQUÍN
+      <span class="brand-sub">CLASES DE GUITARRA</span>
+    </span>
   </a>
+
   <div class="nav-actions">
-    <a href="#libro" class="btn ghost">PDF gratuito ↓</a>
-    <a href="#comprar" class="btn gold">Conocer el método</a>
+    <a href="/metodo.pdf" class="btn ghost" download>↓ PDF gratuito</a>
+    <a href="#metodo" class="btn gold">Conocer el método ↓</a>
   </div>
 </header>
 
@@ -534,8 +630,6 @@ href="https://wa.me/5491150511232?text=Hola%2C%20Joaqu%C3%ADn.%20Llegu%C3%A9%20a
 target="_blank" rel="noopener">Consultar por clases</a>
 
 <main id="top">
-
-<!-- HERO -->
 
 <section class="hero">
  <div class="wide">
@@ -558,8 +652,6 @@ target="_blank" rel="noopener">Consultar por clases</a>
  </div>
 </section>
 
-<!-- LIBRO GRATUITO -->
-
 <section class="light" id="experiencia">
 <div class="wrap">
  <span class="eyebrow">Tu punto de partida</span>
@@ -574,8 +666,6 @@ target="_blank" rel="noopener">Consultar por clases</a>
  <p style="font-size:.88rem;margin-top:1.4em">Un libro de estudio con explicaciones, diagramas y ejercicios para trabajar sobre el instrumento.</p>
 </div>
 </section>
-
-<!-- PROBLEMA -->
 
 <section class="dark">
 <div class="wrap">
@@ -594,8 +684,6 @@ target="_blank" rel="noopener">Consultar por clases</a>
 </div>
 </section>
 
-<!-- ENFOQUE -->
-
 <section class="light">
 <div class="wrap">
  <span class="eyebrow">El enfoque</span>
@@ -606,8 +694,6 @@ target="_blank" rel="noopener">Consultar por clases</a>
  </div>
 </div>
 </section>
-
-<!-- METODO -->
 
 <section class="dark" id="metodo">
 <div class="wrap">
@@ -642,8 +728,6 @@ target="_blank" rel="noopener">Consultar por clases</a>
 </div>
 </section>
 
-<!-- RECORRIDO -->
-
 <section class="light">
 <div class="wrap">
  <span class="eyebrow">El recorrido</span>
@@ -671,8 +755,6 @@ target="_blank" rel="noopener">Consultar por clases</a>
 </div>
 </section>
 
-<!-- OBJETIVOS -->
-
 <section class="dark">
 <div class="wrap">
  <span class="eyebrow">Objetivos de trabajo</span>
@@ -687,8 +769,6 @@ target="_blank" rel="noopener">Consultar por clases</a>
  </ul>
 </div>
 </section>
-
-<!-- CLASES -->
 
 <section class="light">
 <div class="wide">
@@ -715,8 +795,6 @@ target="_blank" rel="noopener">Consultar por clases</a>
 </div>
 </section>
 
-<!-- SOBRE JOAQUIN -->
-
 <section class="dark">
 <div class="wrap">
  <span class="eyebrow">Sobre mí</span>
@@ -732,8 +810,6 @@ target="_blank" rel="noopener">Consultar por clases</a>
  </div>
 </div>
 </section>
-
-<!-- TESTIMONIOS -->
 
 <section class="light">
 <div class="wide">
@@ -769,8 +845,6 @@ target="_blank" rel="noopener">Consultar por clases</a>
 </div>
 </section>
 
-<!-- FAQ -->
-
 <section class="dark">
 <div class="wrap">
  <span class="eyebrow">Preguntas frecuentes</span>
@@ -802,8 +876,6 @@ target="_blank" rel="noopener">Consultar por clases</a>
  </details>
 </div>
 </section>
-
-<!-- COMPRA -->
 
 <section class="light" id="comprar">
 <div class="wrap">
@@ -873,8 +945,6 @@ target="_blank" rel="noopener">Consultar por clases</a>
 </div>
 </section>
 
-<!-- CTA FINAL -->
-
 <section class="final">
 <div class="wrap">
  <span class="eyebrow">El próximo paso</span>
@@ -897,8 +967,6 @@ target="_blank" rel="noopener">Consultar por clases</a>
  <p><a href="https://wa.me/5491150511232" target="_blank" rel="noopener">Escribime por WhatsApp</a></p>
 </footer>
 
-<!-- FLOATING CTA SCRIPT -->
-
 <script>
 (function(){
  const button=document.getElementById('floatingCta');
@@ -915,8 +983,6 @@ target="_blank" rel="noopener">Consultar por clases</a>
  observer.observe(hero);
 })();
 </script>
-
-<!-- PURCHASE FORM SCRIPT -->
 
 <script>
 (function(){
