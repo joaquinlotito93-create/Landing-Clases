@@ -1508,14 +1508,13 @@ target="_blank" rel="noopener">Consultar por clases</a>
   },25000);
 
   // El formulario se envía al iframe oculto.
-  // La respuesta de Apps Script confirma el registro mediante postMessage.
+  // Apps Script confirma el resultado mediante postMessage.
   form.submit();
  });
 
  window.addEventListener('message',function(event){
-  if(event.source!==frame.contentWindow)return;
-
   const data=event.data;
+
   if(!data||data.type!=='pdf-registration')return;
 
   clearTimeout(timeout);
