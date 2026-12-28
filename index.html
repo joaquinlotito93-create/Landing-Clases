@@ -222,21 +222,50 @@ header{
   border-radius:14px;
   overflow:hidden;
   box-shadow:0 30px 80px #000;
-  background:#000
+  background:#000;
+  isolation:isolate;
 }
 
 .photo video{
-  display:block;
   position:absolute;
   inset:0;
+  display:block;
   width:100%;
   height:100%;
+  min-width:100%;
+  min-height:100%;
+  max-width:none;
   object-fit:cover;
   object-position:center;
+  margin:0;
+  padding:0;
   border:0;
   border-radius:0;
   background:#000;
-  pointer-events:none
+}
+
+.sound-toggle{
+  position:absolute;
+  z-index:3;
+  top:14px;
+  right:14px;
+  display:flex;
+  align-items:center;
+  gap:7px;
+  padding:9px 13px;
+  border:1px solid rgba(226,195,141,.7);
+  border-radius:999px;
+  background:rgba(8,9,12,.82);
+  color:var(--gold2);
+  font:600 .75rem var(--body);
+  cursor:pointer;
+  backdrop-filter:blur(8px);
+  transition:.2s;
+}
+
+.sound-toggle:hover{
+  background:rgba(198,164,106,.2);
+  border-color:var(--gold2);
 }
 
 .tag{
@@ -674,6 +703,7 @@ target="_blank" rel="noopener">Consultar por clases</a>
 
    <div class="photo">
     <video
+      id="heroVideo"
       autoplay
       muted
       playsinline
@@ -686,6 +716,17 @@ target="_blank" rel="noopener">Consultar por clases</a>
       <source src="assets/video-joaquin.mp4" type="video/mp4">
       Tu navegador no puede reproducir este video.
     </video>
+
+    <button
+      type="button"
+      class="sound-toggle"
+      id="soundToggle"
+      aria-label="Activar sonido del video"
+    >
+      <span id="soundIcon">🔇</span>
+      <span id="soundText">Activar sonido</span>
+    </button>
+
     <span class="tag">Joaquín Loto · Guitarra</span>
    </div>
 
@@ -1119,6 +1160,73 @@ target="_blank" rel="noopener">Consultar por clases</a>
    button.textContent='Solicitar compra';
   }
  });
+})();
+</script>
+
+<!-- CONTROL DE REPRODUCCIÓN Y SONIDO DEL VIDEO HERO -->
+<script>
+(function(){
+  const video = document.getElementById('heroVideo');
+  const button = document.getElementById('soundToggle');
+  const icon = document.getElementById('soundIcon');
+  const text = document.getElementById('soundText');
+
+  if(!video || !button) return;
+
+  function updateButton(){
+    if(video.muted){
+      icon.textContent = '🔇';
+      text.textContent = 'Activar sonido';
+      button.setAttribute('aria-label','Activar sonido del video');
+    }else{
+      icon.textContent = '🔊';
+      text.textContent = 'Sonido activado';
+      button.setAttribute('aria-label','Silenciar sonido del video');
+    }
+  }
+
+  async function startVideo(){
+    video.muted = true;
+
+    try{
+      await video.play();
+
+      // Intentar activar el sonido automáticamente.
+      video.muted = false;
+      await video.play();
+
+    }catch(error){
+      // Si el navegador bloquea el sonido,
+      // mantener el video reproduciéndose en silencio.
+      video.muted = true;
+
+      try{
+        await video.play();
+      }catch(playError){
+        console.warn('No se pudo iniciar el video:',playError);
+      }
+    }
+
+    updateButton();
+  }
+
+  button.addEventListener('click',async function(){
+    if(video.muted){
+      video.muted = false;
+
+      try{
+        await video.play();
+      }catch(error){
+        video.muted = true;
+      }
+    }else{
+      video.muted = true;
+    }
+
+    updateButton();
+  });
+
+  startVideo();
 })();
 </script>
 
