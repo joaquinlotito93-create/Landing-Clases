@@ -246,26 +246,25 @@ header{
 
 .sound-toggle{
   position:absolute;
-  z-index:3;
+  z-index:10;
   top:14px;
   right:14px;
-  display:flex;
-  align-items:center;
-  gap:7px;
-  padding:9px 13px;
-  border:1px solid rgba(226,195,141,.7);
+  display:block;
+  visibility:visible;
+  opacity:1;
+  padding:11px 16px;
+  border:1px solid #E2C38D;
   border-radius:999px;
-  background:rgba(8,9,12,.82);
-  color:var(--gold2);
-  font:600 .75rem var(--body);
+  background:#08090C;
+  color:#E2C38D;
+  font:800 .75rem var(--body);
   cursor:pointer;
-  backdrop-filter:blur(8px);
-  transition:.2s;
+  pointer-events:auto;
 }
 
 .sound-toggle:hover{
-  background:rgba(198,164,106,.2);
-  border-color:var(--gold2);
+  background:#20242B;
+  border-color:#fff0cf;
 }
 
 .tag{
@@ -709,8 +708,6 @@ target="_blank" rel="noopener">Consultar por clases</a>
       playsinline
       loop
       preload="auto"
-      disablepictureinpicture
-      controlslist="nodownload noplaybackrate nofullscreen"
       aria-label="Joaquín tocando guitarra en vivo"
     >
       <source src="assets/video-joaquin.mp4" type="video/mp4">
@@ -723,8 +720,7 @@ target="_blank" rel="noopener">Consultar por clases</a>
       id="soundToggle"
       aria-label="Activar sonido del video"
     >
-      <span id="soundIcon">🔇</span>
-      <span id="soundText">Activar sonido</span>
+      🔊 ACTIVAR SONIDO
     </button>
 
     <span class="tag">Joaquín Loto · Guitarra</span>
@@ -1163,71 +1159,42 @@ target="_blank" rel="noopener">Consultar por clases</a>
 })();
 </script>
 
-<!-- CONTROL DE REPRODUCCIÓN Y SONIDO DEL VIDEO HERO -->
+<!-- CONTROL DEL SONIDO DEL VIDEO HERO -->
 <script>
-(function(){
+document.addEventListener('DOMContentLoaded', function(){
+
   const video = document.getElementById('heroVideo');
   const button = document.getElementById('soundToggle');
-  const icon = document.getElementById('soundIcon');
-  const text = document.getElementById('soundText');
 
-  if(!video || !button) return;
+  if (!video || !button) return;
 
-  function updateButton(){
-    if(video.muted){
-      icon.textContent = '🔇';
-      text.textContent = 'Activar sonido';
-      button.setAttribute('aria-label','Activar sonido del video');
-    }else{
-      icon.textContent = '🔊';
-      text.textContent = 'Sonido activado';
-      button.setAttribute('aria-label','Silenciar sonido del video');
-    }
-  }
+  video.muted = true;
 
-  async function startVideo(){
-    video.muted = true;
-
-    try{
-      await video.play();
-
-      // Intentar activar el sonido automáticamente.
-      video.muted = false;
-      await video.play();
-
-    }catch(error){
-      // Si el navegador bloquea el sonido,
-      // mantener el video reproduciéndose en silencio.
-      video.muted = true;
-
-      try{
-        await video.play();
-      }catch(playError){
-        console.warn('No se pudo iniciar el video:',playError);
-      }
-    }
-
-    updateButton();
-  }
-
-  button.addEventListener('click',async function(){
-    if(video.muted){
-      video.muted = false;
-
-      try{
-        await video.play();
-      }catch(error){
-        video.muted = true;
-      }
-    }else{
-      video.muted = true;
-    }
-
-    updateButton();
+  video.play().catch(function(error){
+    console.log('Autoplay bloqueado:', error);
   });
 
-  startVideo();
-})();
+  button.addEventListener('click', function(){
+
+    if (video.muted) {
+      video.muted = false;
+      video.volume = 1;
+
+      video.play().then(function(){
+        button.textContent = '🔇 SILENCIAR';
+      }).catch(function(){
+        video.muted = true;
+        button.textContent = '🔊 ACTIVAR SONIDO';
+      });
+
+    } else {
+      video.muted = true;
+      button.textContent = '🔊 ACTIVAR SONIDO';
+    }
+
+  });
+
+});
 </script>
 
 </body>
