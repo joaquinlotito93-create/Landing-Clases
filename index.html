@@ -107,15 +107,8 @@ header{
 
 .brand{
   display:flex;
-  flex-direction:column;
   justify-content:center;
   align-items:center;
-  gap:3px;
-  font-family:var(--body);
-  font-style:normal;
-  font-weight:800;
-  font-size:.83rem;
-  letter-spacing:.12em;
   text-decoration:none;
   text-align:center
 }
@@ -128,14 +121,6 @@ header{
   border-radius:0;
   margin:auto;
   flex-shrink:0
-}
-
-.brand-sub{
-  display:block;
-  color:var(--gold);
-  font-size:.57rem;
-  letter-spacing:.17em;
-  font-weight:600
 }
 
 .nav-actions{
@@ -376,6 +361,54 @@ summary:after{
 details[open] summary:after{transform:rotate(45deg)}
 .answer{padding:0 4px 20px;max-width:65ch}
 
+/* ACCESO INTERMEDIO A LA COMPRA */
+
+.quick-buy{
+  padding-top:55px;
+  padding-bottom:55px
+}
+.quick-buy-panel{
+  text-align:center;
+  border:1px solid rgba(198,164,106,.28);
+  border-left:3px solid var(--gold);
+  border-radius:12px;
+  padding:clamp(28px,5vw,48px);
+  background:
+    radial-gradient(ellipse at 50% 0%,rgba(198,164,106,.12),transparent 70%),
+    linear-gradient(145deg,#191C22,#111318)
+}
+.quick-buy-panel h2{
+  max-width:19ch;
+  margin:0 auto .5em
+}
+.quick-buy-panel>p{
+  max-width:55ch;
+  margin:0 auto 1.4em
+}
+.quick-price{margin:20px auto 24px}
+.quick-price span{
+  display:block;
+  color:var(--muted);
+  font:.72rem var(--mono);
+  letter-spacing:.13em;
+  text-transform:uppercase
+}
+.quick-price strong{
+  display:block;
+  color:var(--gold2);
+  font:500 clamp(2.5rem,7vw,3.6rem)/1.2 var(--display)
+}
+.quick-price small{
+  font-size:.38em;
+  font-family:var(--mono)
+}
+.quick-buy-button{min-width:250px}
+.quick-note{
+  font-size:.78rem!important;
+  margin:16px auto 0!important;
+  color:var(--faint)!important
+}
+
 /* FINAL CTA */
 
 .final{
@@ -544,15 +577,6 @@ footer a{color:var(--gold);text-decoration:none}
     height:49px
   }
 
-  .brand{
-    font-size:.77rem;
-    gap:2px
-  }
-
-  .brand-sub{
-    font-size:.52rem
-  }
-
   .nav-actions{
     flex-direction:row;
     justify-content:center;
@@ -589,6 +613,8 @@ footer a{color:var(--gold);text-decoration:none}
   .actions{align-items:stretch}
   .scroll{padding:8px 0}
   .buy-form button{justify-self:stretch}
+  .quick-buy{padding:42px 0}
+  .quick-buy-button{width:100%}
 }
 
 @media(max-width:350px){
@@ -608,15 +634,8 @@ footer a{color:var(--gold);text-decoration:none}
   <a href="#top" class="brand">
     <img
       src="assets/logo-joaquin.png"
-      alt="Logotipo Joaquín Clases de Guitarra"
-      onerror="this.style.display='none';document.getElementById('logoFallback').style.display='block';"
+      alt="Joaquín Clases de Guitarra"
     >
-    <span id="logoFallback" style="display:none">JOAQUÍN
-      <span class="brand-sub">CLASES DE GUITARRA</span>
-    </span>
-    <span class="brand-wordmark">JOAQUÍN
-      <span class="brand-sub">CLASES DE GUITARRA</span>
-    </span>
   </a>
 
   <div class="nav-actions">
@@ -725,6 +744,29 @@ target="_blank" rel="noopener">Consultar por clases</a>
   </div>
  </div>
  <p style="text-align:center;margin-top:2em">El repertorio es el contexto donde las dos áreas se encuentran: ahí se aplica y se desarrolla el lenguaje.</p>
+</div>
+</section>
+
+<!-- ACCESO RAPIDO A LA COMPRA: NUEVA SECCION INTERMEDIA -->
+
+<section class="quick-buy light" id="acceso-compra">
+<div class="wrap">
+ <div class="quick-buy-panel">
+  <span class="eyebrow">Dojo Musical Completo</span>
+  <h2>Profundizá tu entrenamiento musical.</h2>
+  <p>Accedé al material completo y trabajá sobre armonía, audioperceptiva, improvisación y desarrollo del lenguaje musical.</p>
+
+  <div class="quick-price">
+   <span>Inversión · Argentina</span>
+   <strong>$60.000 <small>ARS</small></strong>
+  </div>
+
+  <a href="#comprar" class="btn gold quick-buy-button">
+   Solicitar el material completo →
+  </a>
+
+  <p class="quick-note">También disponible para estudiantes internacionales.</p>
+ </div>
 </div>
 </section>
 
