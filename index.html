@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -85,8 +86,6 @@ section[id]{scroll-margin-top:150px}
   background:var(--gold)
 }
 
-/* HEADER */
-
 header{
   position:sticky;
   top:0;
@@ -103,7 +102,6 @@ header{
   border-bottom:1px solid rgba(198,164,106,.22);
   box-shadow:0 8px 25px rgba(0,0,0,.25)
 }
-
 .brand{
   display:flex;
   justify-content:center;
@@ -111,7 +109,6 @@ header{
   text-decoration:none;
   text-align:center
 }
-
 .brand img{
   width:58px;
   height:58px;
@@ -121,7 +118,6 @@ header{
   margin:auto;
   flex-shrink:0
 }
-
 .nav-actions{
   display:flex;
   justify-content:center;
@@ -131,7 +127,6 @@ header{
   max-width:470px;
   margin:0 auto
 }
-
 .nav-actions .btn{
   flex:1 1 0;
   min-width:0;
@@ -142,8 +137,6 @@ header{
   white-space:nowrap;
   text-align:center
 }
-
-/* BUTTONS */
 
 .btn{
   display:inline-flex;
@@ -185,8 +178,6 @@ header{
   text-decoration:none
 }
 
-/* HERO */
-
 .hero{
   min-height:85svh;
   display:flex;
@@ -209,8 +200,6 @@ header{
 .sub{font-size:1.15rem;max-width:53ch;margin-bottom:1.8em}
 .actions{display:flex;gap:13px;align-items:center;flex-wrap:wrap}
 
-/* VIDEO HERO */
-
 .photo{
   max-width:360px;
   justify-self:center;
@@ -224,7 +213,6 @@ header{
   background:#000;
   isolation:isolate;
 }
-
 .photo video{
   position:absolute;
   inset:0;
@@ -242,7 +230,6 @@ header{
   border-radius:0;
   background:#000;
 }
-
 .sound-toggle{
   position:absolute;
   z-index:10;
@@ -260,12 +247,10 @@ header{
   cursor:pointer;
   pointer-events:auto;
 }
-
 .sound-toggle:hover{
   background:#20242B;
   border-color:#fff0cf;
 }
-
 .tag{
   position:absolute;
   bottom:14px;
@@ -277,8 +262,6 @@ header{
   border-radius:7px;
   z-index:2
 }
-
-/* CONTENT */
 
 .panel{
   background:linear-gradient(145deg,#191C22,#111318);
@@ -400,8 +383,6 @@ summary:after{
 details[open] summary:after{transform:rotate(45deg)}
 .answer{padding:0 4px 20px;max-width:65ch}
 
-/* ACCESO INTERMEDIO A LA COMPRA */
-
 .quick-buy{
   padding-top:55px;
   padding-bottom:55px
@@ -448,8 +429,6 @@ details[open] summary:after{transform:rotate(45deg)}
   color:var(--faint)!important
 }
 
-/* FINAL CTA */
-
 .final{
   text-align:center;
   background:
@@ -469,8 +448,6 @@ footer{
 }
 footer a{color:var(--gold);text-decoration:none}
 
-/* FLOATING WHATSAPP */
-
 .float{
   position:fixed;
   right:18px;
@@ -484,11 +461,7 @@ footer a{color:var(--gold);text-decoration:none}
 }
 .float.show{opacity:1;transform:none;pointer-events:auto}
 
-/* PURCHASE SECTION */
-
-#comprar{scroll-margin-top:150px}
-#libro{scroll-margin-top:150px}
-#metodo{scroll-margin-top:150px}
+#comprar,#libro,#metodo{scroll-margin-top:150px}
 
 .prices{
   display:grid;
@@ -588,6 +561,93 @@ footer a{color:var(--gold);text-decoration:none}
 .form-status.error{border-color:#d0705c;background:#d0705c1a}
 .form-note{font-size:.82rem;margin:0;color:var(--faint)}
 
+/* VENTANA DE REGISTRO DEL PDF */
+
+.pdf-modal{
+  position:fixed;
+  inset:0;
+  z-index:1000;
+  display:none;
+  align-items:center;
+  justify-content:center;
+  padding:20px;
+  background:rgba(0,0,0,.82);
+  backdrop-filter:blur(8px)
+}
+.pdf-modal.open{display:flex}
+.pdf-modal-card{
+  width:100%;
+  max-width:460px;
+  position:relative;
+  padding:34px;
+  border:1px solid rgba(198,164,106,.35);
+  border-radius:12px;
+  background:linear-gradient(145deg,#191C22,#111318);
+  box-shadow:0 25px 80px #000
+}
+.pdf-modal-card h2{font-size:1.8rem}
+.pdf-modal-card p{font-size:.94rem}
+.pdf-close{
+  position:absolute;
+  top:12px;
+  right:15px;
+  background:none;
+  border:0;
+  color:var(--muted);
+  font-size:1.7rem;
+  cursor:pointer
+}
+.pdf-form{
+  display:grid;
+  gap:14px;
+  margin-top:22px
+}
+.pdf-form label{
+  font-size:.86rem;
+  color:var(--txt);
+  font-weight:700
+}
+.pdf-form input[type="email"]{
+  width:100%;
+  padding:13px 14px;
+  background:var(--bg);
+  color:var(--txt);
+  border:1px solid var(--line);
+  border-radius:6px;
+  font:1rem var(--body)
+}
+.pdf-consent{
+  display:flex;
+  gap:10px;
+  align-items:flex-start;
+  font-size:.8rem!important;
+  color:var(--muted)!important;
+  font-weight:400!important
+}
+.pdf-consent input{margin-top:5px;accent-color:var(--gold)}
+.pdf-status{
+  min-height:0;
+  font-size:.85rem!important;
+  margin:0!important
+}
+.pdf-status.error{color:#e58b79!important}
+.pdf-status.ok{color:#72d49b!important}
+.pdf-success-link{display:none;margin-top:15px}
+.pdf-success-link.show{display:inline-flex}
+.pdf-privacy{
+  font-size:.75rem!important;
+  color:var(--faint)!important;
+  margin-top:14px!important
+}
+#pdfRegistrationFrame{
+  position:absolute;
+  width:1px;
+  height:1px;
+  border:0;
+  left:-9999px;
+  visibility:hidden
+}
+
 /* TABLET */
 
 @media(max-width:820px){
@@ -606,16 +666,8 @@ footer a{color:var(--gold);text-decoration:none}
   .about img{max-width:260px}
   .prices,.buy-form{grid-template-columns:1fr}
 
-  header{
-    padding:9px 12px 12px;
-    gap:9px
-  }
-
-  .brand img{
-    width:49px;
-    height:49px
-  }
-
+  header{padding:9px 12px 12px;gap:9px}
+  .brand img{width:49px;height:49px}
   .nav-actions{
     flex-direction:row;
     justify-content:center;
@@ -624,7 +676,6 @@ footer a{color:var(--gold);text-decoration:none}
     max-width:440px;
     gap:8px
   }
-
   .nav-actions .btn{
     flex:1 1 0;
     width:auto;
@@ -635,24 +686,16 @@ footer a{color:var(--gold);text-decoration:none}
     line-height:1.2;
     white-space:normal
   }
-
-  .hero{
-    padding:52px 0 65px
-  }
-
-  .hero h1{
-    font-size:clamp(2.3rem,9vw,3.2rem)
-  }
-
+  .hero{padding:52px 0 65px}
+  .hero h1{font-size:clamp(2.3rem,9vw,3.2rem)}
   .sub{font-size:1.02rem}
-
   .features{grid-template-columns:1fr}
-
   .btn{width:100%}
   .actions{align-items:stretch}
   .scroll{padding:8px 0}
   .buy-form button{justify-self:stretch}
   .quick-buy{padding:42px 0}
+  .pdf-modal-card{padding:28px 22px}
 }
 
 @media(max-width:350px){
@@ -672,9 +715,8 @@ footer a{color:var(--gold);text-decoration:none}
   <a href="#top" class="brand">
     <img src="assets/logo-joaquin.png" alt="Joaquín Clases de Guitarra">
   </a>
-
   <div class="nav-actions">
-    <a href="/metodo.pdf" class="btn ghost" download>↓ PDF gratuito</a>
+    <a href="#registro-pdf" class="btn ghost js-pdf-download">↓ PDF gratuito</a>
     <a href="#metodo" class="btn gold">Conocer el método ↓</a>
   </div>
 </header>
@@ -685,272 +727,163 @@ target="_blank" rel="noopener">Consultar por clases</a>
 
 <main id="top">
 
-<!-- HERO -->
-
 <section class="hero">
  <div class="wide">
   <div class="grid">
    <div>
     <span class="eyebrow">Joaquín Loto · Dojo Musical Completo</span>
-
     <h1>Entendé lo que tocás. <em>Tocá lo que escuchás en tu cabeza.</em></h1>
-
     <p class="sub">
       Desarrollá tu oído, tu comprensión musical y tu capacidad de improvisar.
       Un enfoque que conecta la audioperceptiva con el instrumento y transforma
       la manera en que estudiás, entendés y construís música.
     </p>
-
     <div class="actions">
-      <a href="/metodo.pdf" class="btn gold" download>↓ Descargar el PDF gratuito</a>
+      <a href="#registro-pdf" class="btn gold js-pdf-download">↓ Descargar el PDF gratuito</a>
       <a href="#experiencia" class="scroll">Conocer el enfoque ↓</a>
     </div>
-
     <p style="font-size:.82rem;margin-top:1.2em">
       Entrenamiento. Comprensión. Autonomía musical.
     </p>
    </div>
 
    <div class="photo">
-    <video
-      id="heroVideo"
-      autoplay
-      muted
-      playsinline
-      loop
-      preload="auto"
-      aria-label="Joaquín tocando guitarra en vivo"
-    >
+    <video id="heroVideo" autoplay muted playsinline loop preload="auto"
+      aria-label="Joaquín tocando guitarra en vivo">
       <source src="assets/video-joaquin.mp4" type="video/mp4">
       Tu navegador no puede reproducir este video.
     </video>
-
-    <button
-      type="button"
-      class="sound-toggle"
-      id="soundToggle"
-      aria-label="Activar sonido del video"
-    >
-      🔊 ACTIVAR SONIDO
-    </button>
-
+    <button type="button" class="sound-toggle" id="soundToggle"
+      aria-label="Activar sonido del video">🔊 ACTIVAR SONIDO</button>
     <span class="tag">Joaquín Loto · Guitarra</span>
    </div>
   </div>
  </div>
 </section>
 
-<!-- PDF GRATUITO -->
-
 <section class="light" id="experiencia">
 <div class="wrap">
  <span class="eyebrow">Material gratuito</span>
-
  <h2>Empezá por comprender las relaciones entre los acordes.</h2>
-
  <p>
    La armonía no es una colección de posiciones aisladas. Detrás de cada
    progresión hay relaciones, funciones y movimientos que podés aprender
    a reconocer y comprender.
  </p>
-
  <div class="panel" id="libro">
   <h3>Explorá el ciclo diatónico en la guitarra</h3>
-
   <p>
     Descargá este material introductorio y empezá a estudiar cómo se relacionan
     los acordes dentro de una tonalidad, cómo se organiza el sistema tonal
     y qué posibilidades aparecen al comprender esas relaciones.
   </p>
-
   <p>
     La propuesta no es memorizar fórmulas sin contexto, sino entender qué
     estás tocando, reconocer cómo se conecta con lo que viene antes y después,
     y llevar esa comprensión al instrumento.
   </p>
-
-  <a href="/metodo.pdf" class="btn gold" download>Descargar el PDF gratuito →</a>
+  <a href="#registro-pdf" class="btn gold js-pdf-download">Descargar el PDF gratuito →</a>
  </div>
-
  <p style="font-size:.88rem;margin-top:1.4em">
    Un primer material de estudio para trabajar directamente sobre la guitarra.
  </p>
 </div>
 </section>
 
-<!-- EL PROBLEMA -->
-
 <section class="dark">
 <div class="wrap">
  <span class="eyebrow">El problema no es la falta de recursos</span>
-
  <h2>Saber muchas cosas no significa poder convertirlas en música.</h2>
-
  <p>
    Podés conocer escalas, arpegios, acordes y frases, y aun así sentir que
    esos conocimientos no se conectan cuando llega el momento de improvisar.
    Algunas situaciones habituales:
  </p>
-
  <div class="cards">
-  <div class="card">
-    Conocés las escalas, pero tus solos suenan a recorridos de escalas.
-  </div>
-
-  <div class="card">
-    Te cuesta seguir los cambios de acordes sin perder la forma del tema.
-  </div>
-
-  <div class="card">
-    Estudiaste licks que no logran aparecer naturalmente cuando improvisás.
-  </div>
-
-  <div class="card">
-    Te cuesta desarrollar una idea musical antes de pasar a la siguiente.
-  </div>
-
-  <div class="card">
-    Reconocés un sonido que te interesa, pero no sabés cómo está construido.
-  </div>
-
-  <div class="card">
-    Sentís que todavía dependés demasiado de posiciones y patrones aprendidos.
-  </div>
+  <div class="card">Conocés las escalas, pero tus solos suenan a recorridos de escalas.</div>
+  <div class="card">Te cuesta seguir los cambios de acordes sin perder la forma del tema.</div>
+  <div class="card">Estudiaste licks que no logran aparecer naturalmente cuando improvisás.</div>
+  <div class="card">Te cuesta desarrollar una idea musical antes de pasar a la siguiente.</div>
+  <div class="card">Reconocés un sonido que te interesa, pero no sabés cómo está construido.</div>
+  <div class="card">Sentís que todavía dependés demasiado de posiciones y patrones aprendidos.</div>
  </div>
-
  <h3 style="font-style:italic;margin-top:1.5em">
    El objetivo no es acumular más información. Es aprender a relacionarla y utilizarla.
  </h3>
 </div>
 </section>
 
-<!-- PROPUESTA CENTRAL -->
-
 <section class="light">
 <div class="wrap">
  <span class="eyebrow">La propuesta</span>
-
  <h2>Que tu oído, tu comprensión y tus manos trabajen en conjunto.</h2>
-
  <div class="panel">
   <p>
     El eje del Dojo Musical Completo es la <strong>audioperceptiva aplicada
     al instrumento</strong>: desarrollar la capacidad de escuchar, reconocer
     y comprender lo que sucede musicalmente, para poder llevarlo a la guitarra.
   </p>
-
   <p>
     No alcanza con saber qué escala corresponde a un acorde o memorizar una
     digitación. También necesitás reconocer el sonido, comprender su función,
     imaginar posibilidades y encontrar la manera de expresarlas musicalmente.
   </p>
-
   <p>
     Por eso el entrenamiento integra las dimensiones armónica, melódica y
     rítmica. No son materias independientes: son aspectos de una misma
     experiencia musical.
   </p>
-
-  <p>
-    <em>
-      La meta es desarrollar mayor autonomía para escuchar, comprender,
-      decidir y crear en el instrumento.
-    </em>
-  </p>
+  <p><em>La meta es desarrollar mayor autonomía para escuchar, comprender,
+  decidir y crear en el instrumento.</em></p>
  </div>
 </div>
 </section>
 
-<!-- ORGANIZACIÓN DEL MÉTODO -->
-
 <section class="dark" id="metodo">
 <div class="wrap">
  <span class="eyebrow">Cómo se organiza el método</span>
-
  <h2>Entrenamiento musical y desarrollo del lenguaje.</h2>
-
  <p>
    Dos áreas complementarias. Una desarrolla las capacidades necesarias
    para desenvolverte musicalmente; la otra amplía los recursos y el
    vocabulario con los que construís tu discurso.
  </p>
-
  <div class="areas">
-
   <div class="area">
    <h3>01 · Entrenamiento musical</h3>
-
-   <p>
-     Desarrollar las capacidades que necesitás para escuchar, comprender,
-     reaccionar e improvisar.
-   </p>
-
+   <p>Desarrollar las capacidades que necesitás para escuchar, comprender,
+   reaccionar e improvisar.</p>
    <ul>
-    <li>
-      <strong>Armónico:</strong> reconocer y comprender acordes,
-      progresiones, funciones y relaciones tonales.
-    </li>
-
-    <li>
-      <strong>Melódico:</strong> desarrollar la percepción, la imaginación
-      musical y la construcción de frases.
-    </li>
-
-    <li>
-      <strong>Rítmico:</strong> trabajar pulso, subdivisión, articulación,
-      acentuación y fraseo.
-    </li>
-
-    <li>
-      <strong>Audioperceptiva:</strong> conectar lo que escuchás internamente
-      con lo que comprendés y ejecutás en el instrumento.
-    </li>
-
-    <li>
-      <strong>Improvisación:</strong> desarrollar motivos, variaciones,
-      continuidad, acompañamiento y construcción de ideas en tiempo real.
-    </li>
+    <li><strong>Armónico:</strong> reconocer y comprender acordes,
+    progresiones, funciones y relaciones tonales.</li>
+    <li><strong>Melódico:</strong> desarrollar la percepción, la imaginación
+    musical y la construcción de frases.</li>
+    <li><strong>Rítmico:</strong> trabajar pulso, subdivisión, articulación,
+    acentuación y fraseo.</li>
+    <li><strong>Audioperceptiva:</strong> conectar lo que escuchás internamente
+    con lo que comprendés y ejecutás en el instrumento.</li>
+    <li><strong>Improvisación:</strong> desarrollar motivos, variaciones,
+    continuidad, acompañamiento y construcción de ideas en tiempo real.</li>
    </ul>
   </div>
-
   <div class="area">
    <h3>02 · Desarrollo del lenguaje</h3>
-
-   <p>
-     Incorporar, comprender y transformar vocabulario musical para ampliar
-     tus posibilidades expresivas.
-   </p>
-
+   <p>Incorporar, comprender y transformar vocabulario musical para ampliar
+   tus posibilidades expresivas.</p>
    <ul>
-    <li>
-      <strong>Vocabulario jazzístico:</strong> frases y recursos entendidos
-      desde su construcción y su contexto armónico.
-    </li>
-
-    <li>
-      <strong>Recursos melódicos:</strong> herramientas para desarrollar
-      líneas, motivos y conexiones entre acordes.
-    </li>
-
-    <li>
-      <strong>Bebop y blues:</strong> fraseo, articulación y sonoridades
-      fundamentales de estas tradiciones.
-    </li>
-
-    <li>
-      <strong>Lenguaje contemporáneo:</strong> recursos de tensión,
-      desplazamiento y <em>outside playing</em>.
-    </li>
-
-    <li>
-      <strong>Estudios y etudes:</strong> material musical sobre repertorio
-      para analizar, incorporar y desarrollar recursos.
-    </li>
+    <li><strong>Vocabulario jazzístico:</strong> frases y recursos entendidos
+    desde su construcción y su contexto armónico.</li>
+    <li><strong>Recursos melódicos:</strong> herramientas para desarrollar
+    líneas, motivos y conexiones entre acordes.</li>
+    <li><strong>Bebop y blues:</strong> fraseo, articulación y sonoridades
+    fundamentales de estas tradiciones.</li>
+    <li><strong>Lenguaje contemporáneo:</strong> recursos de tensión,
+    desplazamiento y <em>outside playing</em>.</li>
+    <li><strong>Estudios y etudes:</strong> material musical sobre repertorio
+    para analizar, incorporar y desarrollar recursos.</li>
    </ul>
   </div>
-
  </div>
-
  <p style="text-align:center;margin-top:2em">
    El repertorio funciona como contexto de aplicación: ahí se encuentran
    el entrenamiento, el vocabulario y las decisiones musicales.
@@ -958,25 +891,18 @@ target="_blank" rel="noopener">Consultar por clases</a>
 </div>
 </section>
 
-<!-- DIFERENCIA ENTRE ENTRENAMIENTO Y LICKS -->
-
 <section class="light">
 <div class="wrap">
  <span class="eyebrow">Una distinción importante</span>
-
  <h2>No se trata de aprender frases para repetirlas.</h2>
-
  <p>
    El vocabulario musical es importante, pero no reemplaza el entrenamiento.
    Aprender una frase puede darte un recurso nuevo; desarrollar la capacidad
    de escuchar, comprender y reaccionar te permite utilizarlo con libertad.
  </p>
-
  <div class="areas">
-
   <div class="area">
    <h3>Aprender vocabulario</h3>
-
    <ul>
     <li>Estudiar frases y recursos de distintos lenguajes.</li>
     <li>Analizar cómo se construyen.</li>
@@ -984,10 +910,8 @@ target="_blank" rel="noopener">Consultar por clases</a>
     <li>Incorporarlos al repertorio y al instrumento.</li>
    </ul>
   </div>
-
   <div class="area">
    <h3>Entrenar la capacidad musical</h3>
-
    <ul>
     <li>Escuchar e identificar lo que sucede.</li>
     <li>Anticipar y reconocer movimientos armónicos.</li>
@@ -995,9 +919,7 @@ target="_blank" rel="noopener">Consultar por clases</a>
     <li>Improvisar, variar y reaccionar en tiempo real.</li>
    </ul>
   </div>
-
  </div>
-
  <p style="margin-top:1.6em">
    Las dos áreas se complementan. El vocabulario aporta recursos; el
    entrenamiento desarrolla la capacidad de comprenderlos y utilizarlos
@@ -1006,58 +928,38 @@ target="_blank" rel="noopener">Consultar por clases</a>
 </div>
 </section>
 
-<!-- COMPRA INTERMEDIA -->
-
 <section class="quick-buy light" id="acceso-compra">
 <div class="wrap">
  <div class="quick-buy-panel">
-
   <span class="eyebrow">Dojo Musical Completo</span>
-
   <h2>Un recorrido de estudio para desarrollar tu musicalidad.</h2>
-
   <p>
     Accedé al material completo y profundizá en el entrenamiento armónico,
     melódico y rítmico, la audioperceptiva aplicada al instrumento,
     la improvisación y el desarrollo del lenguaje musical.
   </p>
-
   <div class="quick-price">
    <span>Inversión · Argentina</span>
    <strong>$60.000 <small>ARS</small></strong>
   </div>
-
-  <a href="#comprar" class="btn gold quick-buy-button">
-    Conocer cómo acceder →
-  </a>
-
-  <p class="quick-note">
-    También disponible para estudiantes internacionales.
-  </p>
-
+  <a href="#comprar" class="btn gold quick-buy-button">Conocer cómo acceder →</a>
+  <p class="quick-note">También disponible para estudiantes internacionales.</p>
  </div>
 </div>
 </section>
 
-<!-- CAMBIO DE ENFOQUE -->
-
 <section class="light">
 <div class="wrap">
  <span class="eyebrow">El recorrido</span>
-
  <h2>De acumular información a desarrollar comprensión musical.</h2>
-
  <p>
    El cambio no consiste simplemente en saber más escalas o memorizar más
    frases. Consiste en poder relacionar lo que estudiás y utilizarlo
    de manera consciente.
  </p>
-
  <div class="areas">
-
   <div class="area">
    <h3>Acumular recursos</h3>
-
    <ul>
     <li>Sumar escalas y licks sin relacionarlos.</li>
     <li>Depender de digitaciones y patrones.</li>
@@ -1066,10 +968,8 @@ target="_blank" rel="noopener">Consultar por clases</a>
     <li>Buscar respuestas únicamente en la memoria muscular.</li>
    </ul>
   </div>
-
   <div class="area">
    <h3>Desarrollar autonomía</h3>
-
    <ul>
     <li>Comprender de dónde surge cada recurso.</li>
     <li>Guiarte también por lo que escuchás.</li>
@@ -1078,19 +978,14 @@ target="_blank" rel="noopener">Consultar por clases</a>
     <li>Utilizar el repertorio para construir lenguaje.</li>
    </ul>
   </div>
-
  </div>
 </div>
 </section>
 
-<!-- OBJETIVOS -->
-
 <section class="dark">
 <div class="wrap">
  <span class="eyebrow">Objetivos de trabajo</span>
-
  <h2>Capacidades que podés desarrollar.</h2>
-
  <ul class="checks">
   <li>✓ Escuchar y seguir el movimiento armónico de un tema.</li>
   <li>✓ Comprender la relación entre tus frases y los acordes.</li>
@@ -1100,7 +995,6 @@ target="_blank" rel="noopener">Consultar por clases</a>
   <li>✓ Comprender y adaptar vocabulario a distintos contextos.</li>
   <li>✓ Construir progresivamente un discurso musical propio.</li>
  </ul>
-
  <p style="margin-top:1.5em;font-size:.9rem">
    El desarrollo de estas capacidades requiere práctica y continuidad.
    El método propone herramientas y un recorrido de estudio para trabajar
@@ -1109,414 +1003,258 @@ target="_blank" rel="noopener">Consultar por clases</a>
 </div>
 </section>
 
-<!-- CLASES -->
-
 <section class="light">
 <div class="wide">
  <span class="eyebrow">Clases individuales</span>
-
  <h2>Un espacio de trabajo adaptado a tus objetivos.</h2>
-
  <div class="features">
-
   <div class="feature">
    <h3>Individuales</h3>
-   <p>
-     Toda la clase está dedicada a tu proceso y tus objetivos musicales.
-   </p>
+   <p>Toda la clase está dedicada a tu proceso y tus objetivos musicales.</p>
   </div>
-
   <div class="feature">
    <h3>Online o presenciales</h3>
-   <p>
-     Elegimos la modalidad que mejor se adapte a vos.
-   </p>
+   <p>Elegimos la modalidad que mejor se adapte a vos.</p>
   </div>
-
   <div class="feature">
    <h3>Personalizadas</h3>
-   <p>
-     Según tu punto de partida, tus intereses y tu experiencia.
-   </p>
+   <p>Según tu punto de partida, tus intereses y tu experiencia.</p>
   </div>
-
   <div class="feature">
    <h3>Con seguimiento</h3>
-   <p>
-     Ejercicios, orientación y feedback sobre tu proceso de estudio.
-   </p>
+   <p>Ejercicios, orientación y feedback sobre tu proceso de estudio.</p>
   </div>
-
  </div>
 </div>
 </section>
 
-<!-- SOBRE MÍ -->
-
 <section class="dark">
 <div class="wrap">
  <span class="eyebrow">Sobre mí</span>
-
  <h2>Por qué enseño así.</h2>
-
  <div class="about">
-
-  <img
-    src="assets/JOAQUIN%20RE%20PRO.jpeg"
+  <img src="assets/JOAQUIN%20RE%20PRO.jpeg"
     alt="Joaquín Loto, guitarrista y profesor de armonía e improvisación"
-    loading="lazy"
-  >
-
+    loading="lazy">
   <div>
    <p>
      Yo también aprendí memorizando posiciones. Sabía mover las manos,
      pero no entendía del todo lo que estaba pasando debajo de lo que tocaba.
    </p>
-
    <p>
      Cuando empecé a entrenar el oído en serio, cambió mi manera de estudiar.
      Entendí la importancia de relacionar lo que uno toca con lo que puede
      escuchar e imaginar.
    </p>
-
    <p>
      Por eso mi especialidad es la armonía y la improvisación jazzística:
      trabajar sobre la conexión entre oído, comprensión musical y ejecución
      instrumental para desarrollar un lenguaje propio.
    </p>
-
-   <p>
-     <strong>Joaquín Loto</strong><br>
-     Guitarrista y profesor de armonía e improvisación.
-   </p>
+   <p><strong>Joaquín Loto</strong><br>
+   Guitarrista y profesor de armonía e improvisación.</p>
   </div>
-
  </div>
 </div>
 </section>
-
-<!-- TESTIMONIOS -->
 
 <section class="light">
 <div class="wide">
  <span class="eyebrow">Testimonios</span>
-
  <h2>Lo que dicen mis alumnos.</h2>
-
  <div class="testimonials">
-
   <div class="quote">
    <span class="stars">★★★★★</span>
-   <p>
-     “Después de mucho tiempo buscando, finalmente di con Joaquín y estoy
-     aprendiendo música como se debe aprender.”
-   </p>
+   <p>“Después de mucho tiempo buscando, finalmente di con Joaquín y estoy
+   aprendiendo música como se debe aprender.”</p>
    <span class="name">— Alejandro</span>
   </div>
-
   <div class="quote">
    <span class="stars">★★★★★</span>
-   <p>
-     “Cada clase abre la cabeza y expande el vocabulario musical.
-     La metodología se adapta a cada alumno.”
-   </p>
+   <p>“Cada clase abre la cabeza y expande el vocabulario musical.
+   La metodología se adapta a cada alumno.”</p>
    <span class="name">— Brian Oropeza</span>
   </div>
-
   <div class="quote">
    <span class="stars">★★★★★</span>
-   <p>
-     “Muy buenas sus clases. Un genio que lo da todo para transmitirlo
-     a sus alumnos.”
-   </p>
+   <p>“Muy buenas sus clases. Un genio que lo da todo para transmitirlo
+   a sus alumnos.”</p>
    <span class="name">— Diego</span>
   </div>
-
   <div class="quote">
    <span class="stars">★★★★★</span>
-   <p>
-     “Excelente profesor, con mucha paciencia. Guía clara y gran guitarrista.”
-   </p>
+   <p>“Excelente profesor, con mucha paciencia. Guía clara y gran guitarrista.”</p>
    <span class="name">— Francisco</span>
   </div>
-
   <div class="quote">
    <span class="stars">★★★★★</span>
-   <p>
-     “Paciente y súper amable con niños. Se adapta a lo que sus estudiantes
-     están buscando.”
-   </p>
+   <p>“Paciente y súper amable con niños. Se adapta a lo que sus estudiantes
+   están buscando.”</p>
    <span class="name">— Cecilia</span>
   </div>
-
  </div>
 </div>
 </section>
 
-<!-- PREGUNTAS FRECUENTES -->
-
 <section class="dark">
 <div class="wrap">
  <span class="eyebrow">Preguntas frecuentes</span>
-
  <h2>Algunas preguntas antes de empezar.</h2>
 
  <details>
   <summary>¿Qué voy a encontrar en el PDF gratuito?</summary>
-  <p class="answer">
-    Un material introductorio sobre el ciclo diatónico y las relaciones
-    entre los acordes de una tonalidad, con explicaciones y recursos
-    para estudiar directamente en la guitarra.
-  </p>
+  <p class="answer">Un material introductorio sobre el ciclo diatónico y las relaciones
+  entre los acordes de una tonalidad, con explicaciones y recursos
+  para estudiar directamente en la guitarra.</p>
  </details>
-
  <details>
   <summary>¿Qué es la audioperceptiva aplicada al instrumento?</summary>
-  <p class="answer">
-    Es trabajar la relación entre lo que escuchás, reconocés e imaginás
-    musicalmente y lo que podés ejecutar en la guitarra. No se trata
-    solamente de identificar sonidos de manera aislada, sino de desarrollar
-    una conexión práctica entre oído, comprensión y ejecución.
-  </p>
+  <p class="answer">Es trabajar la relación entre lo que escuchás, reconocés e imaginás
+  musicalmente y lo que podés ejecutar en la guitarra. No se trata
+  solamente de identificar sonidos de manera aislada, sino de desarrollar
+  una conexión práctica entre oído, comprensión y ejecución.</p>
  </details>
-
  <details>
   <summary>¿Tengo que saber teoría musical?</summary>
-  <p class="answer">
-    Tener conocimientos previos puede ayudarte, pero la teoría no se trabaja
-    como información aislada. La idea es relacionarla con el oído y con
-    situaciones concretas del instrumento.
-  </p>
+  <p class="answer">Tener conocimientos previos puede ayudarte, pero la teoría no se trabaja
+  como información aislada. La idea es relacionarla con el oído y con
+  situaciones concretas del instrumento.</p>
  </details>
-
  <details>
   <summary>¿Sirve si soy intermedio y ya conozco escalas y acordes?</summary>
-  <p class="answer">
-    Sí. El enfoque apunta precisamente a relacionar conocimientos que muchas
-    veces se estudian por separado, para comprenderlos y utilizarlos
-    musicalmente.
-  </p>
+  <p class="answer">Sí. El enfoque apunta precisamente a relacionar conocimientos que muchas
+  veces se estudian por separado, para comprenderlos y utilizarlos
+  musicalmente.</p>
  </details>
-
  <details>
   <summary>¿Tengo que tocar jazz?</summary>
-  <p class="answer">
-    El eje del método es la armonía y la improvisación jazzística. Sin embargo,
-    muchas de las herramientas de comprensión, entrenamiento y desarrollo
-    del lenguaje pueden aplicarse a otros contextos musicales.
-  </p>
+  <p class="answer">El eje del método es la armonía y la improvisación jazzística. Sin embargo,
+  muchas de las herramientas de comprensión, entrenamiento y desarrollo
+  del lenguaje pueden aplicarse a otros contextos musicales.</p>
  </details>
-
  <details>
   <summary>¿El método consiste en aprender licks?</summary>
-  <p class="answer">
-    No. El vocabulario es una parte del trabajo, pero no reemplaza el
-    entrenamiento musical. La propuesta también desarrolla la capacidad
-    de escuchar, comprender, crear motivos, acompañar e improvisar.
-  </p>
+  <p class="answer">No. El vocabulario es una parte del trabajo, pero no reemplaza el
+  entrenamiento musical. La propuesta también desarrolla la capacidad
+  de escuchar, comprender, crear motivos, acompañar e improvisar.</p>
  </details>
-
  <details>
   <summary>¿Cómo son las clases?</summary>
-  <p class="answer">
-    Son individuales, online o presenciales, y se organizan según tu nivel,
-    tus intereses y tus objetivos musicales.
-  </p>
+  <p class="answer">Son individuales, online o presenciales, y se organizan según tu nivel,
+  tus intereses y tus objetivos musicales.</p>
  </details>
-
  <details>
   <summary>¿Cómo puedo consultar por clases?</summary>
-  <p class="answer">
-    Escribime por WhatsApp y contame brevemente qué estás tocando y qué
-    te gustaría desarrollar. A partir de ahí vemos si las clases son
-    adecuadas para vos.
-  </p>
+  <p class="answer">Escribime por WhatsApp y contame brevemente qué estás tocando y qué
+  te gustaría desarrollar. A partir de ahí vemos si las clases son
+  adecuadas para vos.</p>
  </details>
-
 </div>
 </section>
 
-<!-- COMPRA -->
-
 <section class="light" id="comprar">
 <div class="wrap">
-
  <span class="eyebrow">Acceso al material completo</span>
-
  <h2>Adquirí el Dojo Musical Completo.</h2>
-
  <p>
    Accedé al recorrido completo de estudio y profundizá tu entrenamiento
    armónico, melódico y rítmico, la audioperceptiva aplicada al instrumento,
    la improvisación y el desarrollo del lenguaje musical.
  </p>
-
  <div class="prices">
-
   <div class="price">
    <span>Argentina</span>
    <strong>$60.000 ARS</strong>
   </div>
-
   <div class="price">
    <span>Internacional</span>
    <strong>USD 60</strong>
   </div>
-
  </div>
 
  <div class="panel">
-
   <h3>Solicitá el acceso</h3>
-
   <p>
     Completá tus datos y elegí el medio de pago. Me voy a poner en contacto
     con vos para indicarte cómo continuar.
   </p>
 
   <form class="buy-form" id="buyForm" method="post" novalidate>
-
    <div class="field">
     <label for="bf-nombre">Nombre y apellido</label>
-    <input
-      id="bf-nombre"
-      name="nombre"
-      type="text"
-      autocomplete="name"
-      maxlength="100"
-      required
-    >
+    <input id="bf-nombre" name="nombre" type="text"
+      autocomplete="name" maxlength="100" required>
    </div>
-
    <div class="field">
     <label for="bf-email">Correo electrónico</label>
-    <input
-      id="bf-email"
-      name="email"
-      type="email"
-      autocomplete="email"
-      maxlength="150"
-      required
-    >
+    <input id="bf-email" name="email" type="email"
+      autocomplete="email" maxlength="150" required>
    </div>
-
    <div class="field full">
     <label for="bf-pais">País</label>
-    <input
-      id="bf-pais"
-      name="pais"
-      type="text"
-      autocomplete="country-name"
-      maxlength="60"
-      required
-    >
+    <input id="bf-pais" name="pais" type="text"
+      autocomplete="country-name" maxlength="60" required>
    </div>
-
    <fieldset class="full">
     <legend>Medio de pago</legend>
-
     <div class="pay-options">
      <label>
-       <input type="radio" name="medio_de_pago" value="Mercado Pago" required>
-       Mercado Pago
+      <input type="radio" name="medio_de_pago" value="Mercado Pago" required>
+      Mercado Pago
      </label>
-
      <label>
-       <input type="radio" name="medio_de_pago" value="PayPal">
-       PayPal
+      <input type="radio" name="medio_de_pago" value="PayPal">
+      PayPal
      </label>
     </div>
    </fieldset>
-
    <div class="field full">
     <label for="bf-comentario">Comentario (opcional)</label>
-    <textarea
-      id="bf-comentario"
-      name="comentario"
-      maxlength="1000"
-    ></textarea>
+    <textarea id="bf-comentario" name="comentario" maxlength="1000"></textarea>
    </div>
-
    <div class="hp" aria-hidden="true">
     <label for="bf-website">No completar</label>
-    <input
-      id="bf-website"
-      name="website"
-      type="text"
-      tabindex="-1"
-      autocomplete="off"
-    >
+    <input id="bf-website" name="website" type="text"
+      tabindex="-1" autocomplete="off">
    </div>
-
-   <p
-     class="form-status full"
-     id="buyStatus"
-     role="status"
-     aria-live="polite"
-   ></p>
-
-   <button
-     type="submit"
-     class="btn gold full"
-     id="buyButton"
-   >
-     Solicitar acceso
+   <p class="form-status full" id="buyStatus"
+      role="status" aria-live="polite"></p>
+   <button type="submit" class="btn gold full" id="buyButton">
+    Solicitar acceso
    </button>
-
    <p class="form-note full">
      Este formulario no realiza ningún cobro. Tus datos se envían por un
      servicio de formularios y se utilizan únicamente para responder
      tu solicitud.
    </p>
-
    <noscript>
     <p class="form-note full">
       Para enviar la solicitud necesitás tener JavaScript activado.
     </p>
    </noscript>
-
   </form>
  </div>
 </div>
 </section>
 
-<!-- CTA FINAL -->
-
 <section class="final">
 <div class="wrap">
-
  <span class="eyebrow">El próximo paso</span>
-
  <h2>Entendé lo que tocás.<br>Desarrollá tu propio lenguaje.</h2>
-
  <p>
    Empezá explorando el material gratuito. Y si querés profundizar en el
    entrenamiento musical, la audioperceptiva y la improvisación, conocé
    el Dojo Musical Completo.
  </p>
-
  <div class="actions">
-
-  <a href="/metodo.pdf" class="btn gold" download>
+  <a href="#registro-pdf" class="btn gold js-pdf-download">
     Descargar el PDF gratuito
   </a>
-
-  <a
-    href="#comprar"
-    class="btn ghost"
-  >
-    Conocer el material completo →
-  </a>
-
-  <a
-    href="https://wa.me/5491150511232?text=Hola%2C%20Joaqu%C3%ADn.%20Llegu%C3%A9%20a%20trav%C3%A9s%20de%20tu%20p%C3%A1gina%20y%20me%20gustar%C3%ADa%20conocer%20c%C3%B3mo%20son%20tus%20clases."
-    class="btn green"
-    target="_blank"
-    rel="noopener"
-  >
+  <a href="#comprar" class="btn ghost">Conocer el material completo →</a>
+  <a href="https://wa.me/5491150511232?text=Hola%2C%20Joaqu%C3%ADn.%20Llegu%C3%A9%20a%20trav%C3%A9s%20de%20tu%20p%C3%A1gina%20y%20me%20gustar%C3%ADa%20conocer%20c%C3%B3mo%20son%20tus%20clases."
+    class="btn green" target="_blank" rel="noopener">
     Consultar por clases →
   </a>
-
  </div>
 </div>
 </section>
@@ -1528,15 +1266,66 @@ target="_blank" rel="noopener">Consultar por clases</a>
  <p>Entrenamiento. Comprensión. Autonomía musical.</p>
  <p>Joaquín Loto · Clases individuales, online y presenciales.</p>
  <p>
-   <a
-     href="https://wa.me/5491150511232"
-     target="_blank"
-     rel="noopener"
-   >
-     Escribime por WhatsApp
-   </a>
+  <a href="https://wa.me/5491150511232" target="_blank" rel="noopener">
+   Escribime por WhatsApp
+  </a>
  </p>
 </footer>
+
+<!-- VENTANA DE REGISTRO DEL PDF -->
+
+<div class="pdf-modal" id="pdfModal" aria-hidden="true">
+ <div class="pdf-modal-card" role="dialog" aria-modal="true"
+   aria-labelledby="pdfModalTitle">
+  <button type="button" class="pdf-close" id="pdfClose"
+    aria-label="Cerrar">×</button>
+
+  <span class="eyebrow">Material gratuito</span>
+  <h2 id="pdfModalTitle">Recibí el PDF en tu dispositivo.</h2>
+  <p>
+    Dejá tu correo electrónico para acceder al material introductorio
+    sobre el ciclo diatónico en la guitarra.
+  </p>
+
+  <form class="pdf-form" id="pdfLeadForm"
+    method="post"
+    action="https://script.google.com/macros/s/AKfycbzY7_AWsUk4MNRqJzCRKxjAhixmPGl033yrFIc7WVxoLc6dT2911JHcEOEj4DNQ9F51/exec"
+    target="pdfRegistrationFrame">
+
+   <div>
+    <label for="pdfEmail">Correo electrónico</label>
+    <input type="email" id="pdfEmail" name="email"
+      placeholder="tu@email.com" maxlength="150"
+      autocomplete="email" required>
+   </div>
+
+   <label class="pdf-consent">
+    <input type="checkbox" name="consentimiento" value="Sí">
+    <span>Quiero recibir novedades, materiales y contenidos sobre música y formación. (Opcional)</span>
+   </label>
+
+   <button type="submit" class="btn gold" id="pdfSubmit">
+    Acceder al PDF gratuito →
+   </button>
+
+   <p class="pdf-status" id="pdfStatus"
+      role="status" aria-live="polite"></p>
+
+   <a href="/metodo.pdf" class="btn gold pdf-success-link"
+      id="pdfDownload" download>
+    ↓ Descargar mi PDF
+   </a>
+
+   <p class="pdf-privacy">
+    Tu correo se utilizará para gestionar el acceso al material.
+    El consentimiento para recibir comunicaciones comerciales es opcional.
+   </p>
+  </form>
+ </div>
+</div>
+
+<iframe name="pdfRegistrationFrame" id="pdfRegistrationFrame"
+  title="Registro del PDF" aria-hidden="true"></iframe>
 
 <!-- BOTÓN FLOTANTE DE WHATSAPP -->
 
@@ -1544,7 +1333,6 @@ target="_blank" rel="noopener">Consultar por clases</a>
 (function(){
  const button=document.getElementById('floatingCta');
  const hero=document.querySelector('.hero');
-
  if(!button||!hero||!('IntersectionObserver' in window))return;
 
  const observer=new IntersectionObserver(entries=>{
@@ -1557,14 +1345,12 @@ target="_blank" rel="noopener">Consultar por clases</a>
 })();
 </script>
 
-<!-- FORMULARIO DE SOLICITUD -->
+<!-- FORMULARIO DE SOLICITUD DE COMPRA: FORMSubmit -->
 
 <script>
 (function(){
-
  const MI_CORREO='joaquinmonder93@gmail.com';
  const FORM_ENDPOINT='https://formsubmit.co/ajax/'+MI_CORREO.trim();
-
  const form=document.getElementById('buyForm');
  if(!form)return;
 
@@ -1579,9 +1365,7 @@ target="_blank" rel="noopener">Consultar por clases</a>
  }
 
  form.addEventListener('submit',async function(event){
-
   event.preventDefault();
-
   if(button.disabled)return;
 
   show('','');
@@ -1595,14 +1379,8 @@ target="_blank" rel="noopener">Consultar por clases</a>
   if(!form.reportValidity())return;
   if(form.elements.website.value)return;
 
-  if(!MI_CORREO||!MI_CORREO.includes('@')){
-   show('El formulario de compra todavía no está activado.','error');
-   return;
-  }
-
   const data=new FormData(form);
   data.delete('website');
-
   data.append('_subject','Solicitud de acceso · Dojo Musical Completo');
   data.append('producto','Dojo Musical Completo');
   data.append('precio_publicado','Argentina $60.000 ARS / Internacional USD 60');
@@ -1614,7 +1392,6 @@ target="_blank" rel="noopener">Consultar por clases</a>
   const timer=setTimeout(()=>controller.abort(),15000);
 
   try{
-
    const response=await fetch(FORM_ENDPOINT,{
     method:'POST',
     body:data,
@@ -1624,12 +1401,8 @@ target="_blank" rel="noopener">Consultar por clases</a>
 
    const result=await response.json().catch(()=>({}));
 
-   if(
-     !response.ok||
-     result.success===false||
-     result.success==='false'||
-     result.ok===false
-   ){
+   if(!response.ok||result.success===false||
+      result.success==='false'||result.ok===false){
     throw new Error(result.message||'No se pudo enviar la solicitud.');
    }
 
@@ -1637,71 +1410,160 @@ target="_blank" rel="noopener">Consultar por clases</a>
    show(MSG_OK,'ok');
 
   }catch(error){
-
    if(error.name==='AbortError'){
-    show(
-      'La solicitud tardó demasiado en responder. No podemos confirmar el envío. Revisá tu correo o volvé a intentarlo.',
-      'error'
-    );
+    show('La solicitud tardó demasiado en responder. No podemos confirmar el envío. Revisá tu correo o volvé a intentarlo.','error');
    }else{
-    show(
-      'No pudimos confirmar el envío del formulario. Por favor, intentá nuevamente o escribime por WhatsApp.',
-      'error'
-    );
+    show('No pudimos confirmar el envío del formulario. Por favor, intentá nuevamente o escribime por WhatsApp.','error');
    }
-
   }finally{
-
    clearTimeout(timer);
    button.disabled=false;
    button.textContent='Solicitar acceso';
-
   }
+ });
+})();
+</script>
 
+<!-- REGISTRO Y DESCARGA DEL PDF -->
+
+<script>
+(function(){
+ const modal=document.getElementById('pdfModal');
+ const closeButton=document.getElementById('pdfClose');
+ const form=document.getElementById('pdfLeadForm');
+ const email=document.getElementById('pdfEmail');
+ const submitButton=document.getElementById('pdfSubmit');
+ const status=document.getElementById('pdfStatus');
+ const downloadLink=document.getElementById('pdfDownload');
+ const frame=document.getElementById('pdfRegistrationFrame');
+
+ if(!modal||!form||!frame)return;
+
+ let waiting=false;
+ let timeout=null;
+
+ function openModal(){
+  modal.classList.add('open');
+  modal.setAttribute('aria-hidden','false');
+  document.body.style.overflow='hidden';
+  status.textContent='';
+  status.className='pdf-status';
+  downloadLink.classList.remove('show');
+  submitButton.style.display='';
+  submitButton.disabled=false;
+  submitButton.textContent='Acceder al PDF gratuito →';
+  setTimeout(()=>email.focus(),100);
+ }
+
+ function closeModal(){
+  modal.classList.remove('open');
+  modal.setAttribute('aria-hidden','true');
+  document.body.style.overflow='';
+ }
+
+ document.querySelectorAll('.js-pdf-download').forEach(link=>{
+  link.addEventListener('click',function(event){
+   event.preventDefault();
+   openModal();
+  });
  });
 
+ closeButton.addEventListener('click',closeModal);
+
+ modal.addEventListener('click',function(event){
+  if(event.target===modal)closeModal();
+ });
+
+ document.addEventListener('keydown',function(event){
+  if(event.key==='Escape'&&modal.classList.contains('open')){
+   closeModal();
+  }
+ });
+
+ form.addEventListener('submit',function(event){
+  event.preventDefault();
+
+  if(waiting)return;
+  if(!form.reportValidity())return;
+
+  email.value=email.value.trim();
+
+  if(!email.value){
+   email.focus();
+   return;
+  }
+
+  waiting=true;
+  submitButton.disabled=true;
+  submitButton.textContent='Registrando…';
+  status.textContent='Estamos registrando tu correo. Esperá un momento…';
+  status.className='pdf-status';
+
+  timeout=setTimeout(function(){
+   waiting=false;
+   submitButton.disabled=false;
+   submitButton.textContent='Volver a intentar';
+   status.textContent='No pudimos confirmar el registro. Revisá tu conexión e intentá nuevamente.';
+   status.className='pdf-status error';
+  },25000);
+
+  // El formulario se envía al iframe oculto.
+  // La respuesta de Apps Script confirma el registro mediante postMessage.
+  form.submit();
+ });
+
+ window.addEventListener('message',function(event){
+  if(event.source!==frame.contentWindow)return;
+
+  const data=event.data;
+  if(!data||data.type!=='pdf-registration')return;
+
+  clearTimeout(timeout);
+  waiting=false;
+
+  if(data.ok===true){
+   status.textContent='¡Registro confirmado! Ya podés descargar el material.';
+   status.className='pdf-status ok';
+   submitButton.style.display='none';
+   downloadLink.classList.add('show');
+  }else{
+   submitButton.disabled=false;
+   submitButton.textContent='Volver a intentar';
+   status.textContent=data.message||'No pudimos completar el registro. Revisá el correo e intentá nuevamente.';
+   status.className='pdf-status error';
+  }
+ });
 })();
 </script>
 
 <!-- CONTROL DEL SONIDO DEL VIDEO HERO -->
 
 <script>
-document.addEventListener('DOMContentLoaded', function(){
+document.addEventListener('DOMContentLoaded',function(){
+ const video=document.getElementById('heroVideo');
+ const button=document.getElementById('soundToggle');
+ if(!video||!button)return;
 
-  const video = document.getElementById('heroVideo');
-  const button = document.getElementById('soundToggle');
+ video.muted=true;
+ video.play().catch(function(error){
+  console.log('Autoplay bloqueado:',error);
+ });
 
-  if (!video || !button) return;
-
-  video.muted = true;
-
-  video.play().catch(function(error){
-    console.log('Autoplay bloqueado:', error);
-  });
-
-  button.addEventListener('click', function(){
-
-    if (video.muted) {
-
-      video.muted = false;
-      video.volume = 1;
-
-      video.play().then(function(){
-        button.textContent = '🔇 SILENCIAR';
-      }).catch(function(){
-        video.muted = true;
-        button.textContent = '🔊 ACTIVAR SONIDO';
-      });
-
-    } else {
-
-      video.muted = true;
-      button.textContent = '🔊 ACTIVAR SONIDO';
-
-    }
-
-  });
-
+ button.addEventListener('click',function(){
+  if(video.muted){
+   video.muted=false;
+   video.volume=1;
+   video.play().then(function(){
+    button.textContent='🔇 SILENCIAR';
+   }).catch(function(){
+    video.muted=true;
+    button.textContent='🔊 ACTIVAR SONIDO';
+   });
+  }else{
+   video.muted=true;
+   button.textContent='🔊 ACTIVAR SONIDO';
+  }
+ });
 });
 </script>
 
